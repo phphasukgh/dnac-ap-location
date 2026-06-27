@@ -187,14 +187,27 @@ def new_map_locations_from_csv(dnac, csv_file):
                     hostname = device_detail.get('nwDeviceName', device_name)
                     mgmt_ip = device_detail.get('managementIpAddr', 'N/A')
                     location = device_detail.get('location', 'None')
-                    
+                    mac_address = device_detail.get('ethernetMac', 'N/A')
                     print(f'  ✓ Found: {hostname} ({mgmt_ip})')
                     print(f'  ✓ UUID: {device_uuid}')
-                    
+                    print(f'  ✓ MAC Address: {mac_address}')
+                    row['MAC Address'] = mac_address
                     row['Device UUID'] = device_uuid
                     row['Device IP'] = mgmt_ip
                     row['Current Device Location'] = location
                     row['Get Device Status'] = 'Success'
+
+                    # Query existing AP location object using current floor and MAC address
+                    row['Current AP Location'] = {}
+                    if location and location not in ['None', 'N/A', ''] and hostname and hostname not in ['N/A', '']:
+                        floor_id = dnac.get_siteid_by_name(site_name=location)
+                        if floor_id:
+                            existing_ap_location = dnac.get_access_points_positions(
+                                floor_id=floor_id,
+                                name=hostname
+                            )
+                            if existing_ap_location is not None:
+                                row['Current AP Location'] = existing_ap_location[0] if isinstance(existing_ap_location, list) and len(existing_ap_location) > 0 else existing_ap_location
                 
                 # Get site ID for new floor location (use cache if available)
                 if new_floor in site_id_cache:
@@ -476,7 +489,11 @@ def new_map_locations_from_csv(dnac, csv_file):
                                     device_row['AP Position'] = ap_pos_data.get('position', {})
                                     # Store radios as list
                                     device_row['AP Radios'] = ap_pos_data.get('radios', [])
-                                    device_row['AP Position Status'] = 'Retrieved'
+                                    for radio in device_row['AP Radios']:
+                                        if radio.get('attenna', None):
+                                            if not radio['attenna'].get('name', None):
+                                                device_row['AP Radio'] = device_row['Current AP Radio']['radios']
+                                                break
                                 else:
                                     print(f'  ✗ No position found for: {device_name}')
                                     device_row['AP Position'] = {}
@@ -667,7 +684,6 @@ def new_map_locations_from_csv(dnac, csv_file):
                         print(f'FLOOR {floor_num}/{len(floors_to_update)}: {floor_name}')
                         print(f'  ! No APs with valid position data to update')
                         print(f'{"="*80}')
-                
                 print(f'\n{"="*80}')
                 print(f'AP POSITION UPDATE COMPLETE')
                 print(f'{"="*80}')
@@ -769,7 +785,7 @@ def new_map_locations_from_csv(dnac, csv_file):
             print(f'   Success rate: {(fully_successful/total_devices*100):.1f}%' if total_devices > 0 else '   Success rate: N/A')
             
             print('='*80)
-            
+
         return results
             
     except Exception as e:
@@ -849,14 +865,17 @@ def existing_map_locations_from_csv(dnac, csv_file):
                     hostname = device_detail.get('nwDeviceName', device_name)
                     mgmt_ip = device_detail.get('managementIpAddr', 'N/A')
                     location = device_detail.get('location', 'None')
-                    
+                    mac_address = device_detail.get('ethernetMac', 'N/A')
                     print(f'  ✓ Found: {hostname} ({mgmt_ip})')
                     print(f'  ✓ UUID: {device_uuid}')
-                    
+                    print(f'  ✓ MAC Address: {mac_address}')
                     row['Device UUID'] = device_uuid
                     row['Device IP'] = mgmt_ip
                     row['Current Device Location'] = location
+                    row['MAC Address'] = mac_address
                     row['Get Device Status'] = 'Success'
+                    row['Current AP Location'] = {}
+                    current_floor_id = None
                     
                     # Get site ID for current location (use cache if available)
                     if location and location not in ['None', 'N/A', '']:
@@ -866,6 +885,7 @@ def existing_map_locations_from_csv(dnac, csv_file):
                             print(f'  ✓ Site ID: {site_id}')
                             row['Floor ID'] = site_id
                             row['Get Site Status'] = 'Success (Cached)'
+                            current_floor_id = site_id
                         else:
                             print(f'  → Fetching Site ID for: {location}')
                             site_id = dnac.get_siteid_by_name(site_name=location)
@@ -875,6 +895,7 @@ def existing_map_locations_from_csv(dnac, csv_file):
                                 site_id_cache[location] = site_id  # Cache for future use
                                 row['Floor ID'] = site_id
                                 row['Get Site Status'] = 'Success'
+                                current_floor_id = site_id
                             else:
                                 print(f'  ✗ Site Not Found - "{location}" not found in DNA Center')
                                 row['Floor ID'] = 'ERROR: Site not found'
@@ -883,6 +904,15 @@ def existing_map_locations_from_csv(dnac, csv_file):
                         print(f'  ! No current location available')
                         row['Floor ID'] = 'ERROR: No location'
                         row['Get Site Status'] = 'No Location'
+
+                    # Query existing AP location object using current floor and MAC address
+                    if current_floor_id and mac_address and mac_address not in ['N/A', '']:
+                        existing_ap_location = dnac.get_access_points_positions(
+                            floor_id=current_floor_id,
+                            name=hostname
+                        )
+                        if existing_ap_location is not None:
+                            row['Current AP Location'] = existing_ap_location[0] if isinstance(existing_ap_location, list) and len(existing_ap_location) > 0 else existing_ap_location
                 
                 results.append(row)
             
@@ -1145,7 +1175,6 @@ def existing_map_locations_from_csv(dnac, csv_file):
                         print(f'FLOOR {floor_num}/{len(floors_to_update)}: {floor_name}')
                         print(f'  ! No APs with valid position data to update')
                         print(f'{"="*80}')
-                
                 print(f'\n{"="*80}')
                 print(f'AP POSITION UPDATE COMPLETE')
                 print(f'{"="*80}')
@@ -1155,7 +1184,6 @@ def existing_map_locations_from_csv(dnac, csv_file):
             print(f'\n{"="*80}')
             print('SAVING RESULTS')
             print('='*80)
-            
             # Save updated CSV with UUIDs
             logging.debug(f'devices_with_uuids: {json.dumps(results, indent=2)}')
             logging.info(f'\nSaving results to CSV file with UUIDs...')
@@ -1243,7 +1271,7 @@ def save_devices_with_uuids(results, original_fieldnames):
     try:
         # Add new columns at the beginning
         new_fieldnames = ['Device UUID', 'Device IP', 'Current Device Location', 'Get Device Status', 
-                         'New Floor ID', 'Get Site Status', 'Unassign Status', 'Unassign Task ID',
+                         'MAC Address', 'Current AP Location','Existing AP Location', 'New Floor ID', 'Get Site Status', 'Unassign Status', 'Unassign Task ID',
                          'Assign Status', 'Assign Task ID', 'AP Position', 'AP Radios', 
                          'AP Position Status', 'AP Update Status', 'AP Update Task ID'] + list(original_fieldnames)
         
@@ -1255,7 +1283,7 @@ def save_devices_with_uuids(results, original_fieldnames):
                 writer.writerow(result)
         
         print(f'\nUpdated CSV saved to: {filename}')
-        print(f'New columns added: "Device UUID", "Device IP", "Current Device Location", "Get Device Status", "New Floor ID", "Get Site Status", "Unassign Status", "Unassign Task ID", "Assign Status", "Assign Task ID", "AP Position", "AP Radios", "AP Position Status", "AP Update Status", "AP Update Task ID"')
+        print(f'New columns added: "Device UUID", "Device IP", "Current Device Location", "Get Device Status", "MAC Address", "Existing AP Location", "New Floor ID", "Get Site Status", "Unassign Status", "Unassign Task ID", "Assign Status", "Assign Task ID", "AP Position", "AP Radios", "AP Position Status", "AP Update Status", "AP Update Task ID"')
         
     except Exception as e:
         print(f'Error saving results: {e}')
