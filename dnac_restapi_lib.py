@@ -814,20 +814,10 @@ class rest_api_lib:
             logging.info(f'Edit access points positions request submitted for floor: {floor_id}')
             logging.debug(f'Response: {result}')
             
-            # Extract task information if available
-            task_id = result.get('response', {}).get('taskId') if isinstance(result.get('response'), dict) else None
-            task_url = result.get('response', {}).get('url') if isinstance(result.get('response'), dict) else None
-            
-            if task_id:
-                logging.info(f'Edit positions task created - TaskId: {task_id}')
-                return {
-                    'taskId': task_id,
-                    'url': task_url,
-                    'response': result.get('response')
-                }
-            else:
-                logging.info('Edit positions request completed')
-                return result
+            task_id = result.get('response', {}).get('taskId')
+            if not task_id:
+                logging.warning('No taskId found in edit access point positions response')
+            return task_id
             
         except requests.exceptions.HTTPError as err:
             if err.response is not None:
@@ -1003,6 +993,708 @@ class rest_api_lib:
             return None
         except Exception as err:
             logging.error(f'Error getting access point positions: {err}', exc_info=True)
+            return None
+
+
+    def get_planned_access_points_for_floor(self, floor_id):
+        """
+        Get planned access point positions for a specific floor.
+
+        Endpoint:
+            GET /dna/intent/api/v1/floors/{floorId}/planned-access-points
+
+        Args:
+            floor_id (str): Floor Id (required)
+
+        Returns:
+            list|dict|None: Response data payload, or None if error occurs
+        """
+        # Rate limiting check (100 requests per minute per API spec)
+        current_time = time.time()
+        time_elapsed = current_time - self._rate_limit_start_time
+
+        # Reset counter every 60 seconds
+        if time_elapsed >= 60:
+            self._request_count = 0
+            self._rate_limit_start_time = current_time
+
+        # Check if we've hit the rate limit (100 requests per minute)
+        if self._request_count >= 100:
+            sleep_time = 60 - time_elapsed
+            if sleep_time > 0:
+                logging.info(f'Rate limit reached. Sleeping for {sleep_time:.2f} seconds...')
+                time.sleep(sleep_time)
+                self._request_count = 0
+                self._rate_limit_start_time = time.time()
+
+        # Ensure minimum interval between requests (0.6 seconds for 100/min)
+        time_since_last_request = current_time - self._last_request_time
+        if time_since_last_request < 0.6:
+            time.sleep(0.6 - time_since_last_request)
+
+        self._request_count += 1
+        self._last_request_time = time.time()
+
+        if time.time() - self.token_time > 3000:
+            logging.debug('token is expired.')
+            self.get_token()
+
+        headers = {
+            'x-auth-token': self.token,
+            'content-type': 'application/json'
+        }
+
+        url = f'https://{self.dnac_ip}:{self.dnac_port}/dna/intent/api/v1/floors/{floor_id}/planned-access-points'
+
+        logging.info(f'Getting planned access points for floor: {floor_id}')
+
+        try:
+            response = requests.get(url, headers=headers, verify=False)
+            response.raise_for_status()
+            result = response.json()
+
+            logging.info(f'Got planned access points for floor: {floor_id}')
+            logging.debug(f'Response: {result}')
+
+            # Return response data payload
+            return result.get('response', result)
+
+        except requests.exceptions.HTTPError as err:
+            if err.response is not None:
+                status_code = err.response.status_code
+                if status_code == 204:
+                    logging.info(f'No planned access points found for floor: {floor_id}')
+                    return []
+                elif status_code == 400:
+                    logging.error(f'Bad request - invalid parameters: {err}')
+                elif status_code == 401:
+                    logging.error(f'Authentication failed: {err}')
+                elif status_code == 403:
+                    logging.error(f'Forbidden - insufficient permissions: {err}')
+                elif status_code == 404:
+                    logging.error(f'Floor not found: {floor_id}')
+                elif status_code == 406:
+                    logging.error(f'Request not acceptable: {err}')
+                elif status_code == 409:
+                    logging.error(f'Conflict - resource in conflicted state: {err}')
+                elif status_code == 415:
+                    logging.error(f'Unsupported media type: {err}')
+                elif status_code == 500:
+                    logging.error(f'Server error: {err}')
+                elif status_code == 501:
+                    logging.error(f'Not implemented: {err}')
+                elif status_code == 503:
+                    logging.error(f'Service temporarily unavailable: {err}')
+                elif status_code == 504:
+                    logging.error(f'Gateway timeout: {err}')
+                else:
+                    logging.error(f'HTTP error: {err}')
+            else:
+                logging.error(err, exc_info=True)
+            logging.debug(f'Response: {err.response.text if err.response else "No response"}')
+            return None
+        except Exception as err:
+            logging.error(f'Error getting planned access points for floor: {err}', exc_info=True)
+            return None
+
+
+    def get_planned_ap_position(self, floor_id, name=None, mac_address=None,
+                                ap_type=None, offset=None, limit=None):
+        """
+        Get Planned Access Points Positions for a specific floor.
+
+        Endpoint:
+            GET /dna/intent/api/v2/floors/{floorId}/plannedAccessPointPositions
+
+        Args:
+            floor_id (str): Floor Id (required)
+            name (str): Planned Access Point name filter (optional)
+            mac_address (str): Planned Access Point MAC address filter (optional)
+            ap_type (str): Planned Access Point type filter (optional)
+            offset (int): Starting record index (minimum 1) (optional)
+            limit (int): Number of records to return (min 1, max 500) (optional)
+
+        Returns:
+            list|dict|None: response.json()['response'], [] for no-content, None on errors
+        """
+        # Rate limiting check (100 requests per minute per API spec)
+        current_time = time.time()
+        time_elapsed = current_time - self._rate_limit_start_time
+
+        # Reset counter every 60 seconds
+        if time_elapsed >= 60:
+            self._request_count = 0
+            self._rate_limit_start_time = current_time
+
+        # Check if we've hit the rate limit (100 requests per minute)
+        if self._request_count >= 100:
+            sleep_time = 60 - time_elapsed
+            if sleep_time > 0:
+                logging.info(f'Rate limit reached. Sleeping for {sleep_time:.2f} seconds...')
+                time.sleep(sleep_time)
+                self._request_count = 0
+                self._rate_limit_start_time = time.time()
+
+        # Ensure minimum interval between requests (0.6 seconds for 100/min)
+        time_since_last_request = current_time - self._last_request_time
+        if time_since_last_request < 0.6:
+            time.sleep(0.6 - time_since_last_request)
+
+        self._request_count += 1
+        self._last_request_time = time.time()
+
+        if time.time() - self.token_time > 3000:
+            logging.debug('token is expired.')
+            self.get_token()
+
+        headers = {
+            'x-auth-token': self.token,
+            'content-type': 'application/json'
+        }
+
+        # Build query parameters
+        params = {}
+        if name:
+            params['name'] = name
+        if mac_address:
+            params['macAddress'] = mac_address
+        if ap_type:
+            params['type'] = ap_type
+        if offset is not None:
+            params['offset'] = max(offset, 1)  # Minimum 1
+        if limit is not None:
+            params['limit'] = min(max(limit, 1), 500)  # Min 1, Max 500
+
+        url = (
+            f'https://{self.dnac_ip}:{self.dnac_port}/dna/intent/api/v2/floors/'
+            f'{floor_id}/plannedAccessPointPositions'
+        )
+
+        logging.info(f'Getting planned AP positions for floor: {floor_id}')
+        logging.debug(f'Query parameters: {params}')
+
+        try:
+            response = requests.get(url, headers=headers, params=params, verify=False)
+            response.raise_for_status()
+            result = response.json()
+
+            logging.info(f'Got planned AP positions for floor: {floor_id}')
+            logging.debug(f'Response: {result}')
+
+            return result['response']
+
+        except requests.exceptions.HTTPError as err:
+            if err.response is not None:
+                status_code = err.response.status_code
+                if status_code == 204:
+                    logging.info(f'No content returned for floor: {floor_id}')
+                    return []
+                elif status_code == 206:
+                    logging.info(f'Partial content returned for floor: {floor_id}')
+                    try:
+                        return err.response.json().get('response', [])
+                    except Exception:
+                        return []
+                elif status_code == 400:
+                    logging.error(f'Bad request - invalid parameters: {err}')
+                elif status_code == 401:
+                    logging.error(f'Authentication failed: {err}')
+                elif status_code == 403:
+                    logging.error(f'Forbidden - insufficient permissions: {err}')
+                elif status_code == 404:
+                    logging.error(f'Floor not found: {floor_id}')
+                elif status_code == 406:
+                    logging.error(f'Request not acceptable: {err}')
+                elif status_code == 409:
+                    logging.error(f'Conflict - resource in conflicted state: {err}')
+                elif status_code == 415:
+                    logging.error(f'Unsupported media type: {err}')
+                elif status_code == 500:
+                    logging.error(f'Server error: {err}')
+                elif status_code == 501:
+                    logging.error(f'Not implemented: {err}')
+                elif status_code == 503:
+                    logging.error(f'Service temporarily unavailable: {err}')
+                elif status_code == 504:
+                    logging.error(f'Gateway timeout: {err}')
+                else:
+                    logging.error(f'HTTP error: {err}')
+            else:
+                logging.error(err, exc_info=True)
+            logging.debug(f'Response: {err.response.text if err.response else "No response"}')
+            return None
+        except KeyError:
+            logging.error('Planned AP position response missing required key: response')
+            return None
+        except Exception as err:
+            logging.error(f'Error getting planned AP positions for floor: {err}', exc_info=True)
+            return None
+
+
+    def delete_planned_access_point_for_floor(self, floor_id, planned_access_point_uuid):
+        """
+        Delete planned access point for a specific floor.
+
+        Endpoint:
+            DELETE /dna/intent/api/v1/floors/{floorId}/planned-access-points/{plannedAccessPointUuid}
+
+        Args:
+            floor_id (str): Floor Id (required)
+            planned_access_point_uuid (str): Planned Access Point UUID (required)
+
+        Returns:
+            str|None: Task ID from response payload, None if not available or error occurs
+        """
+        # Rate limiting check (50 requests per minute)
+        current_time = time.time()
+        time_elapsed = current_time - self._rate_limit_start_time
+
+        # Reset counter every 60 seconds
+        if time_elapsed >= 60:
+            self._request_count = 0
+            self._rate_limit_start_time = current_time
+
+        # Check if we've hit the rate limit (50 requests per minute)
+        if self._request_count >= 50:
+            sleep_time = 60 - time_elapsed
+            if sleep_time > 0:
+                logging.info(f'Rate limit reached. Sleeping for {sleep_time:.2f} seconds...')
+                time.sleep(sleep_time)
+                self._request_count = 0
+                self._rate_limit_start_time = time.time()
+
+        # Ensure minimum interval between requests (1.2 seconds)
+        time_since_last_request = current_time - self._last_request_time
+        if time_since_last_request < 1.2:
+            time.sleep(1.2 - time_since_last_request)
+
+        self._request_count += 1
+        self._last_request_time = time.time()
+
+        if time.time() - self.token_time > 3000:
+            logging.debug('token is expired.')
+            self.get_token()
+
+        headers = {
+            'x-auth-token': self.token,
+            'content-type': 'application/json'
+        }
+
+        url = (
+            f'https://{self.dnac_ip}:{self.dnac_port}/dna/intent/api/v1/floors/'
+            f'{floor_id}/planned-access-points/{planned_access_point_uuid}'
+        )
+
+        logging.info(
+            f'Deleting planned access point {planned_access_point_uuid} for floor: {floor_id}'
+        )
+
+        try:
+            response = requests.delete(url, headers=headers, verify=False)
+            response.raise_for_status()
+
+            # Expected response format:
+            # {
+            #   "version": "string",
+            #   "response": {"url": "string", "taskId": "string"}
+            # }
+            if response.text:
+                result = response.json()
+                task_id = result.get('response', {}).get('taskId')
+                logging.info(
+                    f'Deleted planned access point {planned_access_point_uuid} for floor: {floor_id}'
+                )
+                logging.debug(f'Response: {result}')
+                if not task_id:
+                    logging.warning('No taskId found in delete planned access point response')
+                return task_id
+
+            logging.info(
+                f'Deleted planned access point {planned_access_point_uuid} for floor: {floor_id}'
+            )
+            return None
+
+        except requests.exceptions.HTTPError as err:
+            if err.response is not None:
+                status_code = err.response.status_code
+                if status_code == 204:
+                    logging.info(
+                        f'Deleted planned access point {planned_access_point_uuid} for floor: {floor_id}'
+                    )
+                    return None
+                elif status_code == 400:
+                    logging.error(f'Bad request - invalid parameters: {err}')
+                elif status_code == 401:
+                    logging.error(f'Authentication failed: {err}')
+                elif status_code == 403:
+                    logging.error(f'Forbidden - insufficient permissions: {err}')
+                elif status_code == 404:
+                    logging.error(
+                        f'Planned access point not found: {planned_access_point_uuid} on floor: {floor_id}'
+                    )
+                elif status_code == 406:
+                    logging.error(f'Request not acceptable: {err}')
+                elif status_code == 409:
+                    logging.error(f'Conflict - resource in conflicted state: {err}')
+                elif status_code == 415:
+                    logging.error(f'Unsupported media type: {err}')
+                elif status_code == 500:
+                    logging.error(f'Server error: {err}')
+                elif status_code == 501:
+                    logging.error(f'Not implemented: {err}')
+                elif status_code == 503:
+                    logging.error(f'Service temporarily unavailable: {err}')
+                elif status_code == 504:
+                    logging.error(f'Gateway timeout: {err}')
+                else:
+                    logging.error(f'HTTP error: {err}')
+            else:
+                logging.error(err, exc_info=True)
+            logging.debug(f'Response: {err.response.text if err.response else "No response"}')
+            return None
+        except Exception as err:
+            logging.error(f'Error deleting planned access point for floor: {err}', exc_info=True)
+            return None
+
+
+    def add_planned_access_points_positions(self, floor_id, positions_data):
+        """
+        Add planned access point positions to a specific floor (bulk).
+
+        Endpoint:
+            POST /dna/intent/api/v2/floors/{floorId}/plannedAccessPointPositions/bulk
+
+        Args:
+            floor_id (str): Floor Id (required)
+            positions_data (list): List of planned AP items to add (min 1, max 100).
+                Each item must contain:
+                [
+                    {
+                        "name": "string",            # Planned AP Name (required)
+                        "macAddress": "string",      # Planned AP MAC address (required)
+                        "type": "string",            # AP type from supported-access-points (required)
+                        "position": {                # Required; coordinates in feet
+                            "x": 0.0,
+                            "y": 0.0,
+                            "z": 0.0
+                        },
+                        "radios": [                  # Min 1, Max 4 (required)
+                            {
+                                "bands": [2.4],      # GHz: 2.4, 5, 6 (min 1, max 3)
+                                "channel": 1,        # Channel (integer, required)
+                                "txPower": 20,       # Transmit power in dBm (required)
+                                "antenna": {         # Required
+                                    "name": "string",      # From supported-access-points
+                                    "azimuth": 0,          # 0-360 degrees
+                                    "elevation": 0         # -90 to 90 degrees
+                                }
+                            }
+                        ]
+                    }
+                ]
+
+        Returns:
+            str|None: Task ID from response payload, None if not available or error occurs
+        """
+        if not positions_data:
+            logging.error('positions_data list is empty')
+            return None
+
+        if len(positions_data) > 100:
+            logging.error(
+                f'positions_data exceeds maximum limit: {len(positions_data)} items (max 100)'
+            )
+            return None
+
+        # Rate limiting check (50 requests per minute)
+        current_time = time.time()
+        time_elapsed = current_time - self._rate_limit_start_time
+
+        if time_elapsed >= 60:
+            self._request_count = 0
+            self._rate_limit_start_time = current_time
+
+        if self._request_count >= 50:
+            sleep_time = 60 - time_elapsed
+            if sleep_time > 0:
+                logging.info(f'Rate limit reached. Sleeping for {sleep_time:.2f} seconds...')
+                time.sleep(sleep_time)
+                self._request_count = 0
+                self._rate_limit_start_time = time.time()
+
+        time_since_last_request = current_time - self._last_request_time
+        if time_since_last_request < 1.2:
+            time.sleep(1.2 - time_since_last_request)
+
+        self._request_count += 1
+        self._last_request_time = time.time()
+
+        if time.time() - self.token_time > 3000:
+            logging.debug('token is expired.')
+            self.get_token()
+
+        headers = {
+            'x-auth-token': self.token,
+            'Content-Type': 'application/json'
+        }
+
+        url = (
+            f'https://{self.dnac_ip}:{self.dnac_port}/dna/intent/api/v2/floors/'
+            f'{floor_id}/plannedAccessPointPositions/bulk'
+        )
+
+        logging.info(
+            f'Adding {len(positions_data)} planned AP position(s) to floor: {floor_id}'
+        )
+        logging.debug(f'Payload: {positions_data}')
+
+        try:
+            response = requests.post(
+                url, headers=headers, data=json.dumps(positions_data), verify=False
+            )
+            response.raise_for_status()
+            result = response.json()
+
+            logging.info(f'Add planned AP positions request submitted for floor: {floor_id}')
+            logging.debug(f'Response: {result}')
+
+            task_id = result.get('response', {}).get('taskId')
+            if not task_id:
+                logging.warning('No taskId found in add planned access point positions response')
+            return task_id
+
+        except requests.exceptions.HTTPError as err:
+            if err.response is not None:
+                status_code = err.response.status_code
+                if status_code == 400:
+                    logging.error(f'Bad request - invalid parameters: {err}')
+                elif status_code == 401:
+                    logging.error(f'Authentication failed: {err}')
+                elif status_code == 403:
+                    logging.error(f'Forbidden - insufficient permissions: {err}')
+                elif status_code == 404:
+                    logging.error(f'Floor not found: {floor_id}')
+                elif status_code == 406:
+                    logging.error(f'Request not acceptable: {err}')
+                elif status_code == 409:
+                    logging.error(f'Conflict - resource in conflicted state: {err}')
+                elif status_code == 415:
+                    logging.error(f'Unsupported media type: {err}')
+                elif status_code == 500:
+                    logging.error(f'Server error: {err}')
+                elif status_code == 501:
+                    logging.error(f'Not implemented: {err}')
+                elif status_code == 503:
+                    logging.error(f'Service temporarily unavailable: {err}')
+                elif status_code == 504:
+                    logging.error(f'Gateway timeout: {err}')
+                else:
+                    logging.error(f'HTTP error: {err}')
+            else:
+                logging.error(err, exc_info=True)
+            logging.debug(f'Response: {err.response.text if err.response else "No response"}')
+            return None
+        except Exception as err:
+            logging.error(f'Error adding planned AP positions for floor: {err}', exc_info=True)
+            return None
+
+
+    def assign_planned_aps_to_operations(self, floor_id, assignments_data):
+        """
+        Assign planned access points to operational access points (bulk).
+
+        Endpoint:
+            POST /dna/intent/api/v2/floors/{floorId}/plannedAccessPointPositions/assignAccessPointPositions
+
+        OpenAPI schema summary:
+            - Request body: array of 1..100 items
+            - Each item (required fields):
+                {
+                    "plannedAccessPointId": "string",
+                    "accessPointId": "string"
+                }
+            - Response: response.taskId
+
+        Args:
+            floor_id (str): Floor Id (required)
+            assignments_data (list): Assignment mapping list with plannedAccessPointId and accessPointId
+
+        Returns:
+            str|None: Task ID from response payload, None if not available or error occurs
+        """
+        if not assignments_data:
+            logging.error('assignments_data list is empty')
+            return None
+
+        if not isinstance(assignments_data, list):
+            logging.error('assignments_data must be a list')
+            return None
+
+        if len(assignments_data) > 100:
+            logging.error(
+                f'assignments_data exceeds maximum limit: {len(assignments_data)} items (max 100)'
+            )
+            return None
+
+        # Validate request schema: array items with required plannedAccessPointId/accessPointId
+        for index, item in enumerate(assignments_data, start=1):
+            if not isinstance(item, dict):
+                logging.error(f'assignments_data[{index}] must be an object')
+                return None
+
+            planned_ap_id = str(item.get('plannedAccessPointId', '')).strip()
+            access_point_id = str(item.get('accessPointId', '')).strip()
+
+            if not planned_ap_id:
+                logging.error(
+                    f'assignments_data[{index}] missing required field: plannedAccessPointId'
+                )
+                return None
+
+            if not access_point_id:
+                logging.error(
+                    f'assignments_data[{index}] missing required field: accessPointId'
+                )
+                return None
+
+        # Rate limiting check (50 requests per minute)
+        current_time = time.time()
+        time_elapsed = current_time - self._rate_limit_start_time
+
+        if time_elapsed >= 60:
+            self._request_count = 0
+            self._rate_limit_start_time = current_time
+
+        if self._request_count >= 50:
+            sleep_time = 60 - time_elapsed
+            if sleep_time > 0:
+                logging.info(f'Rate limit reached. Sleeping for {sleep_time:.2f} seconds...')
+                time.sleep(sleep_time)
+                self._request_count = 0
+                self._rate_limit_start_time = time.time()
+
+        time_since_last_request = current_time - self._last_request_time
+        if time_since_last_request < 1.2:
+            time.sleep(1.2 - time_since_last_request)
+
+        self._request_count += 1
+        self._last_request_time = time.time()
+
+        if time.time() - self.token_time > 3000:
+            logging.debug('token is expired.')
+            self.get_token()
+
+        headers = {
+            'x-auth-token': self.token,
+            'Content-Type': 'application/json'
+        }
+
+        url = (
+            f'https://{self.dnac_ip}:{self.dnac_port}/dna/intent/api/v2/floors/'
+            f'{floor_id}/plannedAccessPointPositions/assignAccessPointPositions'
+        )
+
+        logging.info(
+            f'Assigning {len(assignments_data)} planned AP mapping(s) on floor: {floor_id}'
+        )
+        logging.debug(f'Payload: {assignments_data}')
+
+        try:
+            response = requests.post(
+                url, headers=headers, data=json.dumps(assignments_data), verify=False
+            )
+            response.raise_for_status()
+
+            # Expected response schema: {"version":"...","response":{"url":"...","taskId":"..."}}
+            result = response.json() if response.text else {}
+
+            logging.info(f'Assign planned APs request submitted for floor: {floor_id}')
+            logging.debug(f'Response: {result}')
+
+            task_id = result.get('response', {}).get('taskId') if isinstance(result, dict) else None
+            if not task_id:
+                logging.warning('No taskId found in assign planned APs response')
+            return task_id
+
+        except requests.exceptions.HTTPError as err:
+            if err.response is not None:
+                status_code = err.response.status_code
+                if status_code == 202:
+                    logging.info('Request accepted, task creation in progress')
+                elif status_code == 204:
+                    logging.info('Request successful - no content returned')
+                elif status_code == 206:
+                    logging.info('Partial content returned')
+                elif status_code == 400:
+                    logging.error(f'Bad request - invalid parameters: {err}')
+                elif status_code == 401:
+                    logging.error(f'Authentication failed: {err}')
+                elif status_code == 403:
+                    logging.error(f'Forbidden - insufficient permissions: {err}')
+                elif status_code == 404:
+                    logging.error(f'Floor not found: {floor_id}')
+                elif status_code == 409:
+                    logging.error(f'Conflict - resource in conflicted state: {err}')
+                elif status_code == 415:
+                    logging.error(f'Unsupported media type: {err}')
+                elif status_code == 500:
+                    logging.error(f'Server error: {err}')
+                elif status_code == 501:
+                    logging.error(f'Not implemented: {err}')
+                elif status_code == 502:
+                    logging.error(f'Bad gateway: {err}')
+                elif status_code == 503:
+                    logging.error(f'Service temporarily unavailable: {err}')
+                elif status_code == 504:
+                    logging.error(f'Gateway timeout: {err}')
+                else:
+                    logging.error(f'HTTP error: {err}')
+            else:
+                logging.error(err, exc_info=True)
+            logging.debug(f'Response: {err.response.text if err.response else "No response"}')
+            return None
+        except Exception as err:
+            logging.error(f'Error assigning planned APs to operations: {err}', exc_info=True)
+            return None
+
+
+    def get_map_supported_access_points(self):
+        """
+        Query map supported access points.
+
+        Endpoint:
+            GET /dna/intent/api/v1/maps/supported-access-points
+
+        Returns:
+            list|dict|None: Response payload from Catalyst Center API.
+        """
+        if time.time() - self.token_time > 3000:
+            logging.debug('token is expired.')
+            self.get_token()
+
+        headers = {
+            'x-auth-token': self.token,
+            'content-type': 'application/json'
+        }
+
+        url = f'https://{self.dnac_ip}:{self.dnac_port}/dna/intent/api/v1/maps/supported-access-points'
+
+        logging.info('Querying map supported access points')
+
+        try:
+            response = requests.get(url, headers=headers, verify=False)
+            response.raise_for_status()
+            result = response.json()
+
+            logging.info('Got map supported access points successfully')
+
+            return result
+        except requests.exceptions.HTTPError as err:
+            logging.error(f'HTTP error getting map supported access points: {err}')
+            logging.debug(f'Response: {err.response.text if err.response else "No response"}')
+            return None
+        except Exception as err:
+            logging.error(f'Error getting map supported access points: {err}', exc_info=True)
             return None
 
 

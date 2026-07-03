@@ -1,0 +1,3021 @@
+[
+  {
+    "apType": "AP9167EH",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "AIR-ANT2547V-NS-5GHz",
+          "AIR-ANT2588P4M-NS-5GHz",
+          "AIR-ANT5114P2M-NS",
+          "AIR-ANT2568VG-NS-5GHz",
+          "AIR-ANT2513P4M-NS-5GHz",
+          "FM-PANEL-19-5GHz",
+          "IW-ANT-OMM-53-N-5GHz",
+          "IW-ANT-H90-510-N-5GHz",
+          "IW-ANT-SKD-513-Q-5GHz",
+          "IW-ANT-SKS-514-Q-5GHz",
+          "IW-ANT-PNL-59-N-5GHz",
+          "IW-ANT-OMH-2567-N-x-TRI-5GHz",
+          "IW-ANT-OMV-2567-N-x-TRI-5GHz"
+        ]
+      },
+      {
+        "band": "6",
+        "names": [
+          "IW-ANT-OMV-2567-N-x-TRI-6GHz",
+          "IW-ANT-OMH-2567-N-x-TRI-6GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "AIR-ANT2413P2M-NS",
+          "AIR-ANT2513P4M-NS-2.4GHz",
+          "AIR-ANT2568VG-NS-2.4GHz",
+          "AIR-ANT2588P4M-NS-2.4GHz",
+          "AIR-ANT2547V-NS-2.4GHz",
+          "IW-ANT-OMV-2567-N-x-TRI-2.4GHz",
+          "IW-ANT-OMH-2567-N-x-TRI-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "APESW6300",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "AIR-ANT5180V-N",
+          "AIR-ANT5150HG-N",
+          "AIR-ANT5150VG-N",
+          "AIR-ANT5114P2M-N",
+          "AIR-ANT2547V-N-5GHz",
+          "AIR-ANT2547VG-N-5GHz",
+          "AIR-ANT2568VG-N-5GHz",
+          "AIR-ANT2588P3M-N-5GHz",
+          "AIR-ANT2513P4M-N-5GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "AIR-ANT2450V-N",
+          "AIR-ANT2480V-N",
+          "AIR-ANT2450HG-N",
+          "AIR-ANT2450VG-N",
+          "AIR-ANT2413P2M-N",
+          "AIR-ANT2547V-N-2.4GHz",
+          "AIR-ANT2547VG-N-2.4GHz",
+          "AIR-ANT2568VG-N-2.4GHz",
+          "AIR-ANT2588P3M-N-2.4GHz",
+          "AIR-ANT2513P4M-N-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "AP1550",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "AIR-ANT2547V-N-5GHz",
+          "AIR-ANT5175V-N",
+          "AIR-ANT58G10SSA",
+          "CUSH-S54717P",
+          "CUSH-S49014WP",
+          "AIR-ANT5140V-N",
+          "AIR-ANT5114P-N",
+          "AIR-ANT5117S-N",
+          "AIR-ANT2480V-N",
+          "AIR-ANT2450V-N",
+          "AIR-ANT5180V-N",
+          "AIR-ANT5114P2M-N",
+          "Internal-1550-5GHz",
+          "AIR-ANT2588P3M-N-5GHz",
+          "AIR-ANT2547VG-N-5GHz",
+          "AIR-ANT5150VG-N",
+          "AIR-ANT5150HG-N",
+          "AIR-ANT2568VG-N-5GHz",
+          "AIR-ANT2547VG-NS-5GHz",
+          "AIR-ANT2568VG-NS-5GHz",
+          "AIR-ANT2588P4M-NS-5GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "AIR-ANT2547V-N-2.4GHz",
+          "AIR-ANT2455V",
+          "CUSH-S2406BP",
+          "AIR-ANT2450V-N",
+          "AIR-ANT2480V-N",
+          "AIR-ANT2413P2M-N",
+          "Internal-1550-2.4GHz",
+          "AIR-ANT2420V-N",
+          "AIR-ANT2450VG-N",
+          "AIR-ANT2450HG-N",
+          "AIR-ANT2588P3M-N-2.4GHz",
+          "AIR-ANT2547VG-N-2.4GHz",
+          "AIR-ANT2568VG-N-2.4GHz",
+          "AIR-ANT2547VG-NS-2.4GHz",
+          "AIR-ANT2568VG-NS-2.4GHz",
+          "AIR-ANT2588P4M-NS-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "AP1810W",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "Internal-1810W-5GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "Internal-1810W-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "CW9174E",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "MA-ANT-3-C6-5GHz",
+          "MA-ANT-3-D6-5GHz",
+          "MA-ANT-3-E6-5GHz",
+          "MA-ANT-3-F6-5GHz",
+          "CW-ANT-T-O2-D8-5GHz",
+          "CW-ANT-T-D2-D8-5GHz",
+          "C-ANT9101-5GHz",
+          "C-ANT9101-Single-5GHz",
+          "C-ANT9102-5GHz",
+          "C-ANT9102-Single-5GHz",
+          "C-ANT9103-5GHz",
+          "C-ANT9103-Single-5GHz",
+          "AIR-ANT2524V4C-R-5GHz",
+          "AIR-ANT2524V4C-RS-5GHz",
+          "AIR-ANT2544V4M-R-5GHz",
+          "AIR-ANT2544V4M-RS-5GHz",
+          "AIR-ANT2566P4W-R-5GHz",
+          "AIR-ANT2566P4W-RS-5GHz",
+          "AIR-ANT2566D4M-R-5GHz",
+          "AIR-ANT2566D4M-RS-5GHz"
+        ]
+      },
+      {
+        "band": "6",
+        "names": [
+          "2_CW-ANT-T-O2-D8-Dual-6GHz",
+          "2_CW-ANT-T-D2-D8-Dual-6GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "MA-ANT-3-C6-2.4GHz",
+          "MA-ANT-3-D6-2.4GHz",
+          "MA-ANT-3-E6-2.4GHz",
+          "MA-ANT-3-F6-2.4GHz",
+          "0_CW-ANT-T-O2-D8-2.4GHz",
+          "2_CW-ANT-T-O2-D8-Dual-2.4GHz",
+          "0_CW-ANT-T-D2-D8-2.4GHz",
+          "2_CW-ANT-T-D2-D8-Dual-2.4GHz",
+          "C-ANT9101-2.4GHz",
+          "C-ANT9102-2.4GHz",
+          "C-ANT9103-2.4GHz",
+          "AIR-ANT2524V4C-R-2.4GHz",
+          "AIR-ANT2524V4C-RS-2.4GHz",
+          "AIR-ANT2544V4M-R-2.4GHz",
+          "AIR-ANT2544V4M-RS-2.4GHz",
+          "AIR-ANT2566P4W-R-2.4GHz",
+          "AIR-ANT2566P4W-RS-2.4GHz",
+          "AIR-ANT2566D4M-R-2.4GHz",
+          "AIR-ANT2566D4M-RS-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "AP3800E",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "AIR-ANT2524DB-R-5GHz",
+          "AIR-ANT2524DW-R-5GHz",
+          "AIR-ANT2524DG-R-5GHz",
+          "AIR-ANT2566P4W-R-5GHz",
+          "AIR-ANT2524V4C-R-5GHz",
+          "AIR-ANT2544V4M-R-5GHz",
+          "AIR-ANT2535SDW-R-5GHz",
+          "AIR-ANT2566D4M-R-5GHz",
+          "AIR-ANT2544V4M-R8-5GHz",
+          "AIR-ANT2524DW-RS-5GHz",
+          "AIR-ANT2524V4C-RS-5GHz",
+          "AIR-ANT2535SDW-RS-5GHz",
+          "AIR-ANT2544V4M-RS-5GHz",
+          "AIR-ANT2566D4M-RS-5GHz",
+          "AIR-ANT2566P4W-RS-5GHz",
+          "AIR-ANT2513P4M-N-5GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "AIR-ANT2524DB-R-2.4GHz",
+          "AIR-ANT2524DW-R-2.4GHz",
+          "AIR-ANT2524DG-R-2.4GHz",
+          "AIR-ANT2566P4W-R-2.4GHz",
+          "AIR-ANT2524V4C-R-2.4GHz",
+          "AIR-ANT2544V4M-R-2.4GHz",
+          "AIR-ANT2535SDW-R-2.4GHz",
+          "AIR-ANT2566D4M-R-2.4GHz",
+          "AIR-ANT2544V4M-R8-2.4GHz",
+          "AIR-ANT2524DW-RS-2.4GHz",
+          "AIR-ANT2524V4C-RS-2.4GHz",
+          "AIR-ANT2535SDW-RS-2.4GHz",
+          "AIR-ANT2544V4M-RS-2.4GHz",
+          "AIR-ANT2566D4M-RS-2.4GHz",
+          "AIR-ANT2566P4W-RS-2.4GHz",
+          "AIR-ANT2513P4M-N-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "APIW3700",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "AIR-ANT2547V-N-5GHz",
+          "AIR-ANT2547VG-N-5GHz",
+          "AIR-ANT2524V4C-R-5GHz",
+          "AIR-ANT2544V4M-R-5GHz",
+          "AIR-ANT2566P4W-R-5GHz",
+          "AIR-ANT2513P4M-N-5GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "AIR-ANT2547V-N-2.4GHz",
+          "AIR-ANT2547VG-N-2.4GHz",
+          "AIR-ANT2524V4C-R-2.4GHz",
+          "AIR-ANT2544V4M-R-2.4GHz",
+          "AIR-ANT2566P4W-R-2.4GHz",
+          "AIR-ANT2513P4M-N-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "AP3800I",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "Internal-3800-5GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "Internal-3800-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "AP803",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "AIR-ANT2524DB-R-5GHz",
+          "AIR-ANT2547V-N-5GHz",
+          "AIR-ANT5114P2M-N",
+          "ANT-2-WLAN-D-O-5GHz",
+          "ANT-5-4G2WL2G1-O-5GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "AIR-ANT2524DB-R-2.4GHz",
+          "AIR-ANT2547V-N-2.4GHz",
+          "AIR-ANT2413P2M-N",
+          "ANT-2-WLAN-D-O-2.4GHz",
+          "ANT-5-4G2WL2G1-O-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "APWPWIFI6",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "W-ANTM2050D-RPSMA-5GHz",
+          "5G-ANTM-O-4-B-5GHz",
+          "ANT-7-5G4WL2G1-O-5GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "W-ANTM2050D-RPSMA-2.4GHz",
+          "5G-ANTM-O-4-B-2.4GHz",
+          "ANT-7-5G4WL2G1-O-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "AP9162I",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "Internal-CW9162I-x-5GHz"
+        ]
+      },
+      {
+        "band": "6",
+        "names": [
+          "Internal-CW9162I-x-6GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "Internal-CW9162I-x-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "AP1310",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "AIR-ANT5135D-R",
+          "AIR-ANT5145V-R",
+          "AIR-ANT5160V-R",
+          "AIR-ANT5170V-R",
+          "AIR-ANT5195V-R",
+          "AIR-ANT5135DB-R",
+          "AIR-ANT5135DW-R",
+          "AIR-ANT5135DG-R",
+          "OSPREY-DIRECTIONAL",
+          "OSPREY-OMNI",
+          "AIR-ANT2450S-R"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "BR1310",
+          "AIR-ANT4941",
+          "AIR-ANT1728",
+          "AIR-ANT2012",
+          "AIR-ANT1729",
+          "AIR-ANT2410Y-R",
+          "AIR-ANT5959",
+          "AIR-ANT3549",
+          "AIR-ANT2506",
+          "AIR-ANT3213",
+          "AIR-ANT2460",
+          "AIR-ANT2465",
+          "AIR-ANT2485",
+          "AIR-ANT24120",
+          "AIR-ANT2414S-R",
+          "AIR-ANT1949",
+          "AIR-ANT2422DB-R",
+          "AIR-ANT2422DW-R",
+          "AIR-ANT2422DG-R",
+          "OSPREY-DIRECTIONAL",
+          "OSPREY-OMNI",
+          "AIR-ANT2450S-R",
+          "AIR-ANT24020V-R",
+          "AIR-ANT2452V-R"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "AP9105ELX",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "ISR-AP1101AX-x-5GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "ISR-AP1101AX-x-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "APIW9167IH",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "Internal-IW9167IH-x-5GHz"
+        ]
+      },
+      {
+        "band": "6",
+        "names": [
+          "Internal-IW9167IH-x-6GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "Internal-IW9167IH-x-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "AP9166D1",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "1_Internal-CW9166D-x-5GHz",
+          "2_Internal-CW9166D-x-Dual-5GHz"
+        ]
+      },
+      {
+        "band": "6",
+        "names": [
+          "Internal-CW9166D-x-Dual-6GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "Internal-CW9166D-x-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "AP3800P",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "AIR-ANT2524DB-R-5GHz",
+          "AIR-ANT2524DW-R-5GHz",
+          "AIR-ANT2524DG-R-5GHz",
+          "AIR-ANT2566P4W-R-5GHz",
+          "AIR-ANT2524V4C-R-5GHz",
+          "AIR-ANT2544V4M-R-5GHz",
+          "AIR-ANT2535SDW-R-5GHz",
+          "AIR-ANT2566D4M-R-5GHz",
+          "AIR-ANT2544V4M-R8-5GHz",
+          "AIR-ANT2513P4M-N-5GHz",
+          "AIR-ANT2513P4M-NS-5GHz",
+          "AIR-ANT2524DW-RS-5GHz",
+          "AIR-ANT2524V4C-RS-5GHz",
+          "AIR-ANT2535SDW-RS-5GHz",
+          "AIR-ANT2544V4M-RS-5GHz",
+          "AIR-ANT2566D4M-RS-5GHz",
+          "AIR-ANT2566P4W-RS-5GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "AIR-ANT2524DB-R-2.4GHz",
+          "AIR-ANT2524DW-R-2.4GHz",
+          "AIR-ANT2524DG-R-2.4GHz",
+          "AIR-ANT2566P4W-R-2.4GHz",
+          "AIR-ANT2524V4C-R-2.4GHz",
+          "AIR-ANT2544V4M-R-2.4GHz",
+          "AIR-ANT2535SDW-R-2.4GHz",
+          "AIR-ANT2566D4M-R-2.4GHz",
+          "AIR-ANT2544V4M-R8-2.4GHz",
+          "AIR-ANT2513P4M-N-2.4GHz",
+          "AIR-ANT2513P4M-NS-2.4GHz",
+          "AIR-ANT2524DW-RS-2.4GHz",
+          "AIR-ANT2524V4C-RS-2.4GHz",
+          "AIR-ANT2535SDW-RS-2.4GHz",
+          "AIR-ANT2544V4M-RS-2.4GHz",
+          "AIR-ANT2566D4M-RS-2.4GHz",
+          "AIR-ANT2566P4W-RS-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "APIW6300DC",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "AIR-ANT5180V-N",
+          "AIR-ANT5150HG-N",
+          "AIR-ANT5150VG-N",
+          "AIR-ANT5114P2M-N",
+          "AIR-ANT2547V-N-5GHz",
+          "AIR-ANT2547VG-N-5GHz",
+          "AIR-ANT2568VG-N-5GHz",
+          "AIR-ANT2588P3M-N-5GHz",
+          "AIR-ANT2513P4M-N-5GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "AIR-ANT2450V-N",
+          "AIR-ANT2480V-N",
+          "AIR-ANT2450HG-N",
+          "AIR-ANT2450VG-N",
+          "AIR-ANT2413P2M-N",
+          "AIR-ANT2547V-N-2.4GHz",
+          "AIR-ANT2547VG-N-2.4GHz",
+          "AIR-ANT2568VG-N-2.4GHz",
+          "AIR-ANT2588P3M-N-2.4GHz",
+          "AIR-ANT2513P4M-N-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "AP1260",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "AIR-ANT5135DG-R",
+          "AIR-ANT5135D-R",
+          "AIR-ANT5135DB-R",
+          "AIR-ANT5135DW-R",
+          "AIR-ANT5145V-R",
+          "AIR-ANT5160V-R",
+          "AIR-ANT5170V-R",
+          "AIR-ANT5195V-R",
+          "AIR-ANT5140V-R",
+          "AIR-ANT2451V-R",
+          "AIR-ANT2450S-R",
+          "AIR-ANT5135SDW-R",
+          "AIR-ANT2451NV-R-5GHz",
+          "AIR-ANT5140NV-R",
+          "AIR-ANT5160NP-R"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "AIR-ANT2422DG-R",
+          "AIR-ANT4941",
+          "AIR-ANT2422DB-R",
+          "AIR-ANT2422DW-R",
+          "AIR-ANT2460",
+          "AIR-ANT2465",
+          "AIR-ANT2485",
+          "AIR-ANT1728",
+          "AIR-ANT2012",
+          "AIR-ANT1729",
+          "AIR-ANT2410Y-R",
+          "AIR-ANT5959",
+          "AIR-ANT3549",
+          "AIR-ANT2506",
+          "AIR-ANT3213",
+          "AIR-ANT2430V-R",
+          "AIR-ANT24120",
+          "AIR-ANT2414S-R",
+          "AIR-ANT1949",
+          "AIR-ANT2451V-R",
+          "AIR-ANT2450S-R",
+          "AIR-ANT2460NP-R",
+          "AIR-ANT2422SDW-R",
+          "AIR-ANT2451NV-R-2.4GHz",
+          "AIR-ANT2450NV-R",
+          "AIR-ANT24020V-R",
+          "AIR-ANT2452V-R",
+          "AIR-ANT2440NV-R"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "AP3201",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "AIR-ANT5175V-N",
+          "AIR-ANT58G10SSA",
+          "CUSH-S54717P",
+          "CUSH-S49014WP"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "AIR-ANT2455V",
+          "CUSH-S2406BP",
+          "AIR-ANT24120"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "AP602I",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "Internal-602i-5.0GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "Internal-602i-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "AP802HAGN",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "AIR-ANTM2050D-R-5GHz",
+          "AIR-ANT2524DB-R-5GHz",
+          "AIR-ANT5140V-R",
+          "AIR-ANT5140NV-R"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "AIR-ANTM2050D-R-2.4GHz",
+          "AIR-ANT2524DB-R-2.4GHz",
+          "AIR-ANT2430V-R",
+          "AIR-ANT2440NV-R"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "CW9172H",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "Internal-CW9172H-x-5GHz"
+        ]
+      },
+      {
+        "band": "6",
+        "names": [
+          "Internal-CW9172H-x-6GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "Internal-CW9172H-x-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "AP1840I",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "Internal-1840-5GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "Internal-1840-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "CW9172I",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "1_Internal-CW9172I-x-5GHz",
+          "2_Internal-CW9172I-x-Single-5GHz"
+        ]
+      },
+      {
+        "band": "6",
+        "names": [
+          "Internal-CW9172I-x-Single-6GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "Internal-CW9172I-x-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "AP3500E",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "AIR-ANT5135DG-R",
+          "AIR-ANT5135D-R",
+          "AIR-ANT5135DB-R",
+          "AIR-ANT5135DW-R",
+          "AIR-ANT5145V-R",
+          "AIR-ANT5160V-R",
+          "AIR-ANT5170V-R",
+          "AIR-ANT5195V-R",
+          "AIR-ANT5140V-R",
+          "AIR-ANT2451V-R",
+          "AIR-ANT2450S-R",
+          "AIR-ANT5135SDW-R",
+          "AIR-ANT2451NV-R-5GHz",
+          "AIR-ANT5140NV-R",
+          "AIR-ANT5160NP-R",
+          "AIR-ANT2566D4M-R-5GHz",
+          "AIR-ANT2524DW-RS-5GHz",
+          "AIR-ANT2524V4C-RS-5GHz",
+          "AIR-ANT2535SDW-RS-5GHz",
+          "AIR-ANT2544V4M-RS-5GHz",
+          "AIR-ANT2566D4M-RS-5GHz",
+          "AIR-ANT2566P4W-RS-5GHz",
+          "AIR-ANT2524DB-R-5GHz",
+          "AIR-ANT2524DG-R-5GHz",
+          "AIR-ANT2524DW-R-5GHz",
+          "AIR-ANT2535SDW-R-5GHz",
+          "AIR-ANT2524V4C-R-5GHz",
+          "AIR-ANT2566P4W-R-5GHz",
+          "AIR-ANT2544V4M-R-5GHz",
+          "AIR-ANT2544V4M-R8-5GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "AIR-ANT2422DG-R",
+          "AIR-ANT4941",
+          "AIR-ANT2422DB-R",
+          "AIR-ANT2422DW-R",
+          "AIR-ANT2460",
+          "AIR-ANT2465",
+          "AIR-ANT2485",
+          "AIR-ANT1728",
+          "AIR-ANT2012",
+          "AIR-ANT1729",
+          "AIR-ANT2410Y-R",
+          "AIR-ANT5959",
+          "AIR-ANT3549",
+          "AIR-ANT2506",
+          "AIR-ANT3213",
+          "AIR-ANT2430V-R",
+          "AIR-ANT24120",
+          "AIR-ANT2414S-R",
+          "AIR-ANT1949",
+          "AIR-ANT2451V-R",
+          "AIR-ANT2450S-R",
+          "AIR-ANT2460NP-R",
+          "AIR-ANT2422SDW-R",
+          "AIR-ANT2451NV-R-2.4GHz",
+          "AIR-ANT2450NV-R",
+          "AIR-ANT24020V-R",
+          "AIR-ANT2452V-R",
+          "AIR-ANT2440NV-R",
+          "AIR-ANT2566D4M-R-2.4GHz",
+          "AIR-ANT2524DW-RS-2.4GHz",
+          "AIR-ANT2524V4C-RS-2.4GHz",
+          "AIR-ANT2535SDW-RS-2.4GHz",
+          "AIR-ANT2544V4M-RS-2.4GHz",
+          "AIR-ANT2566D4M-RS-2.4GHz",
+          "AIR-ANT2566P4W-RS-2.4GHz",
+          "AIR-ANT2524DB-R-2.4GHz",
+          "AIR-ANT2524DG-R-2.4GHz",
+          "AIR-ANT2524DW-R-2.4GHz",
+          "AIR-ANT2535SDW-R-2.4GHz",
+          "AIR-ANT2524V4C-R-2.4GHz",
+          "AIR-ANT2566P4W-R-2.4GHz",
+          "AIR-ANT2544V4M-R-2.4GHz",
+          "AIR-ANT2544V4M-R8-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "AP801GN",
+    "antennaPatterns": [
+      {
+        "band": "2.4",
+        "names": [
+          "AIR-ANT4941",
+          "AIR-ANT2422DB-R"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "AP1800I",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "Internal-1800I-5GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "Internal-1800I-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "AP802AGN",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "Internal-802.11"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "Internal-802.11"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "AP3500I",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "Internal-3500i-5GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "Internal-3500i-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "AP9105W",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "Internal-C9105AXW-5GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "Internal-C9105AXW-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "AP3500P",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "AIR-ANT5140NV-R",
+          "AIR-ANT5135DB-R",
+          "AIR-ANT2451NV-R-5GHz",
+          "AIR-ANT5135DG-R",
+          "AIR-ANT5135D-R",
+          "AIR-ANT5135DW-R",
+          "AIR-ANT5140V-R",
+          "AIR-ANT5135SDW-R",
+          "AIR-ANT5160NP-R",
+          "AIR-ANT25137NP-R-5GHz",
+          "AIR-ANT2524DW-RS-5GHz",
+          "AIR-ANT2524V4C-RS-5GHz",
+          "AIR-ANT2535SDW-RS-5GHz",
+          "AIR-ANT2544V4M-RS-5GHz",
+          "AIR-ANT2566D4M-RS-5GHz",
+          "AIR-ANT2566P4W-RS-5GHz",
+          "AIR-ANT2524DB-R-5GHz",
+          "AIR-ANT2524DG-R-5GHz",
+          "AIR-ANT2524DW-R-5GHz",
+          "AIR-ANT2535SDW-R-5GHz",
+          "AIR-ANT2524V4C-R-5GHz",
+          "AIR-ANT2566P4W-R-5GHz",
+          "AIR-ANT2544V4M-R-5GHz",
+          "AIR-ANT2544V4M-R8-5GHz",
+          "AIR-ANT2566D4M-R-5GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "AIR-ANT2422SDW-R",
+          "AIR-ANT4941",
+          "AIR-ANT2422DG-R",
+          "AIR-ANT2422DB-R",
+          "AIR-ANT2422DW-R",
+          "AIR-ANT1728",
+          "AIR-ANT2410Y-R",
+          "AIR-ANT2506",
+          "AIR-ANT2430V-R",
+          "AIR-ANT1949",
+          "AIR-ANT2450S-R",
+          "AIR-ANT2460NP-R",
+          "AIR-ANT2451NV-R-2.4GHz",
+          "AIR-ANT2440NV-R",
+          "AIR-ANT2460P-R",
+          "AIR-ANT2485P-R",
+          "AIR-ANT25137NP-R-2.4GHz",
+          "AIR-ANT2524DW-RS-2.4GHz",
+          "AIR-ANT2524V4C-RS-2.4GHz",
+          "AIR-ANT2535SDW-RS-2.4GHz",
+          "AIR-ANT2544V4M-RS-2.4GHz",
+          "AIR-ANT2566D4M-RS-2.4GHz",
+          "AIR-ANT2566P4W-RS-2.4GHz",
+          "AIR-ANT2524DB-R-2.4GHz",
+          "AIR-ANT2524DG-R-2.4GHz",
+          "AIR-ANT2524DW-R-2.4GHz",
+          "AIR-ANT2535SDW-R-2.4GHz",
+          "AIR-ANT2524V4C-R-2.4GHz",
+          "AIR-ANT2566P4W-R-2.4GHz",
+          "AIR-ANT2544V4M-R-2.4GHz",
+          "AIR-ANT2544V4M-R8-2.4GHz",
+          "AIR-ANT2566D4M-R-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "AP1250",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "AIR-ANT5135DG-R",
+          "AIR-ANT5135D-R",
+          "AIR-ANT5135DB-R",
+          "AIR-ANT5135DW-R",
+          "AIR-ANT5145V-R",
+          "AIR-ANT5160V-R",
+          "AIR-ANT5170V-R",
+          "AIR-ANT5195V-R",
+          "AIR-ANT5140V-R",
+          "AIR-ANT2451V-R",
+          "AIR-ANT2450S-R",
+          "AIR-ANT5135SDW-R",
+          "AIR-ANT2451NV-R-5GHz",
+          "AIR-ANT5140NV-R",
+          "AIR-ANT5160NP-R"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "AIR-ANT2422DG-R",
+          "AIR-ANT4941",
+          "AIR-ANT2422DB-R",
+          "AIR-ANT2422DW-R",
+          "AIR-ANT2460",
+          "AIR-ANT2465",
+          "AIR-ANT2485",
+          "AIR-ANT1728",
+          "AIR-ANT2012",
+          "AIR-ANT1729",
+          "AIR-ANT2410Y-R",
+          "AIR-ANT5959",
+          "AIR-ANT3549",
+          "AIR-ANT2506",
+          "AIR-ANT3213",
+          "AIR-ANT2430V-R",
+          "AIR-ANT24120",
+          "AIR-ANT2414S-R",
+          "AIR-ANT1949",
+          "AIR-ANT2451V-R",
+          "AIR-ANT2450S-R",
+          "AIR-ANT2460NP-R",
+          "AIR-ANT2422SDW-R",
+          "AIR-ANT2451NV-R-2.4GHz",
+          "AIR-ANT2450NV-R",
+          "AIR-ANT24020V-R",
+          "AIR-ANT2452V-R"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "AP5212",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "AIR-ANT1000",
+          "AIR-ANT5135D-R",
+          "AIR-ANT5145V-R",
+          "AIR-ANT5160V-R",
+          "AIR-ANT5170V-R",
+          "AIR-ANT5195V-R",
+          "CUSH-S5157WP",
+          "CUSH-S24516DBP",
+          "AIR-ANT5135DB-R",
+          "AIR-ANT5135DW-R",
+          "AIR-ANT5135DG-R"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "AIR-ANT1000",
+          "AIR-ANT4941",
+          "AIR-ANT1728",
+          "AIR-ANT2012",
+          "AIR-ANT1729",
+          "AIR-ANT5959",
+          "AIR-ANT2506",
+          "AIR-ANT3213",
+          "AIR-ANT2460",
+          "AIR-ANT2465",
+          "AIR-ANT2485",
+          "CUSH-S24516DBP",
+          "AIR-ANT24120",
+          "AIR-ANT2414S-R",
+          "AIR-ANT1949",
+          "AIR-ANT2422DB-R",
+          "AIR-ANT2422DW-R",
+          "AIR-ANT2422DG-R",
+          "AIR-ANT24020V-R",
+          "AIR-ANT2452V-R"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "APOEAP1810",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "Internal-OEAP1810-5GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "Internal-OEAP1810-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "AP1700I",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "Internal-1700-5GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "Internal-1700-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "AP9176I",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "1_Internal-CW9176I-x-5GHz",
+          "0_Internal-CW9176I-x-Dual-5GHz"
+        ]
+      },
+      {
+        "band": "6",
+        "names": [
+          "Internal-CW9176I-x-6GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "Internal-CW9176I-x-Dual-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "AP1562D",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "Internal-1562D-5GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "Internal-1562D-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "AP1562E",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "AIR-ANT5180V-N",
+          "AIR-ANT5150HG-N",
+          "AIR-ANT5150VG-N",
+          "AIR-ANT5114P-N",
+          "AIR-ANT5114P2M-N",
+          "AIR-ANT2547V-N-5GHz",
+          "AIR-ANT2547VG-N-5GHz",
+          "AIR-ANT2547VG-NS-5GHz",
+          "AIR-ANT2568VG-N-5GHz",
+          "AIR-ANT2568VG-NS-5GHz",
+          "AIR-ANT2588P3M-N-5GHz",
+          "AIR-ANT2588P4M-NS-5GHz",
+          "AIR-ANT5140V-N",
+          "AIR-ANT2513P4M-N-5GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "AIR-ANT2450V-N",
+          "AIR-ANT2480V-N",
+          "AIR-ANT2450HG-N",
+          "AIR-ANT2450VG-N",
+          "AIR-ANT2413P2M-N",
+          "AIR-ANT2455V",
+          "AIR-ANT2547V-N-2.4GHz",
+          "AIR-ANT2547VG-N-2.4GHz",
+          "AIR-ANT2547VG-NS-2.4GHz",
+          "AIR-ANT2568VG-N-2.4GHz",
+          "AIR-ANT2568VG-NS-2.4GHz",
+          "AIR-ANT2588P3M-N-2.4GHz",
+          "AIR-ANT2588P4M-NS-2.4GHz",
+          "AIR-ANT2513P4M-N-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "AP9124I",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "Internal-C9124AXI-x-5GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "Internal-C9124AXI-x-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "AP1700E",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "AIR-ANT2524DB-R-5GHz",
+          "AIR-ANT2524DW-R-5GHz",
+          "AIR-ANT2524DG-R-5GHz",
+          "AIR-ANT2566P4W-R-5GHz",
+          "AIR-ANT2524V4C-R-5GHz",
+          "AIR-ANT2544V4M-R-5GHz",
+          "AIR-ANT2535SDW-R-5GHz",
+          "AIR-ANT2535SDW-RS-5GHz",
+          "AIR-ANT2513P4M-N-5GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "AIR-ANT2524DB-R-2.4GHz",
+          "AIR-ANT2524DW-R-2.4GHz",
+          "AIR-ANT2524DG-R-2.4GHz",
+          "AIR-ANT2566P4W-R-2.4GHz",
+          "AIR-ANT2524V4C-R-2.4GHz",
+          "AIR-ANT2544V4M-R-2.4GHz",
+          "AIR-ANT2535SDW-R-2.4GHz",
+          "AIR-ANT2535SDW-RS-2.4GHz",
+          "AIR-ANT2513P4M-N-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "AP9164I",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "Internal-CW9164I-x-5GHz"
+        ]
+      },
+      {
+        "band": "6",
+        "names": [
+          "Internal-CW9164I-x-6GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "Internal-CW9164I-x-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "AP4800",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "0_Internal-4800-Dual-5GHz",
+          "1_Internal-4800-5GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "0_Internal-4800-Dual-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "AP1562I",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "Internal-1562I-5GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "Internal-1562I-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "AP2600E",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "AIR-ANT2524DB-R-5GHz",
+          "AIR-ANT2524DW-R-5GHz",
+          "AIR-ANT2524DG-R-5GHz",
+          "AIR-ANT2566P4W-R-5GHz",
+          "AIR-ANT2524V4C-R-5GHz",
+          "AIR-ANT2544V4M-R-5GHz",
+          "AIR-ANT2535SDW-R-5GHz",
+          "AIR-ANT2524DW-RS-5GHz",
+          "AIR-ANT2524V4C-RS-5GHz",
+          "AIR-ANT2535SDW-RS-5GHz",
+          "AIR-ANT2544V4M-RS-5GHz",
+          "AIR-ANT2566D4M-RS-5GHz",
+          "AIR-ANT2566P4W-RS-5GHz",
+          "AIR-ANT2544V4M-R8-5GHz",
+          "AIR-ANT2566D4M-R-5GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "AIR-ANT2524DB-R-2.4GHz",
+          "AIR-ANT2524DW-R-2.4GHz",
+          "AIR-ANT2524DG-R-2.4GHz",
+          "AIR-ANT2566P4W-R-2.4GHz",
+          "AIR-ANT2524V4C-R-2.4GHz",
+          "AIR-ANT2544V4M-R-2.4GHz",
+          "AIR-ANT2535SDW-R-2.4GHz",
+          "AIR-ANT2524DW-RS-2.4GHz",
+          "AIR-ANT2524V4C-RS-2.4GHz",
+          "AIR-ANT2535SDW-RS-2.4GHz",
+          "AIR-ANT2544V4M-RS-2.4GHz",
+          "AIR-ANT2566D4M-RS-2.4GHz",
+          "AIR-ANT2566P4W-RS-2.4GHz",
+          "AIR-ANT2544V4M-R8-2.4GHz",
+          "AIR-ANT2566D4M-R-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "AP2600I",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "Internal-2600-5GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "Internal-2600-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "AP9124D",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "Internal-C9124AXD-x-5GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "Internal-C9124AXD-x-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "CW9179F",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "1_Internal-CW9179F-x-BH-5GHz",
+          "1_Internal-CW9179F-x-SH-DP15-5GHz",
+          "2_Internal-CW9179F-x-BL-5GHz",
+          "2_Internal-CW9179F-x-SL-DN15-5GHz",
+          "2_CW-ANT-T-D3-N-5GHz",
+          "2_AIR-ANT2588P4M-NS-5GHz",
+          "2_AIR-ANT2566D4M-RS-5GHz",
+          "2_AIR-ANT2566P4W-RS-5GHz",
+          "2_AIR-ANT2566D4M-R-5GHz",
+          "2_AIR-ANT2566P4W-R-5GHz"
+        ]
+      },
+      {
+        "band": "6",
+        "names": [
+          "Internal-CW9179F-x-N-6GHz",
+          "Internal-CW9179F-x-W-6GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "Internal-CW9179F-x-2.4GHz",
+          "CW-ANT-T-D3-N-2.4GHz",
+          "AIR-ANT2588P4M-NS-2.4GHz",
+          "AIR-ANT2566D4M-RS-2.4GHz",
+          "AIR-ANT2566P4W-RS-2.4GHz",
+          "AIR-ANT2566D4M-R-2.4GHz",
+          "AIR-ANT2566P4W-R-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "AP9136I",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "1_Internal-9136-5GHz",
+          "2_Internal-9136-Single-5GHz"
+        ]
+      },
+      {
+        "band": "6",
+        "names": [
+          "Internal-9136-6GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "Internal-9136-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "AP9124E",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "AIR-ANT2547VG-NS-5GHz",
+          "AIR-ANT2547V-N-5GHz",
+          "AIR-ANT2547VG-N-5GHz",
+          "AIR-ANT2588P3M-N-5GHz",
+          "AIR-ANT2568VG-N-5GHz",
+          "AIR-ANT2513P4M-N-5GHz",
+          "AIR-ANT5180V-N",
+          "AIR-ANT5114P2M-N",
+          "AIR-ANT2568VG-NS-5GHz",
+          "AIR-ANT2588P4M-NS-5GHz",
+          "AIR-ANT5114P-N",
+          "AIR-ANT2513P4M-NS-5GHz",
+          "AIR-ANT5150VG-N",
+          "AIR-ANT5140V-N",
+          "AIR-ANT5150VG-N",
+          "AIR-ANT5150HG-N"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "AIR-ANT2547VG-NS-2.4GHz",
+          "AIR-ANT2547V-N-2.4GHz",
+          "AIR-ANT2547VG-N-2.4GHz",
+          "AIR-ANT2588P3M-N-2.4GHz",
+          "AIR-ANT2568VG-N-2.4GHz",
+          "AIR-ANT2513P4M-N-2.4GHz",
+          "AIR-ANT2450V-N",
+          "AIR-ANT2480V-N",
+          "AIR-ANT2413P2M-N",
+          "AIR-ANT2450HG-N",
+          "AIR-ANT2450VG-N",
+          "AIR-ANT2455V",
+          "AIR-ANT2568VG-NS-2.4GHz",
+          "AIR-ANT2588P4M-NS-2.4GHz",
+          "AIR-ANT2513P4M-NS-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "AP1850E",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "AIR-ANT2524DB-R-5GHz",
+          "AIR-ANT2524DW-R-5GHz",
+          "AIR-ANT2524DG-R-5GHz",
+          "AIR-ANT2566P4W-R-5GHz",
+          "AIR-ANT2524V4C-R-5GHz",
+          "AIR-ANT2544V4M-R-5GHz",
+          "AIR-ANT2535SDW-R-5GHz",
+          "AIR-ANT2535SDW-RS-5GHz",
+          "AIR-ANT2513P4M-N-5GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "AIR-ANT2524DB-R-2.4GHz",
+          "AIR-ANT2524DW-R-2.4GHz",
+          "AIR-ANT2524DG-R-2.4GHz",
+          "AIR-ANT2566P4W-R-2.4GHz",
+          "AIR-ANT2524V4C-R-2.4GHz",
+          "AIR-ANT2544V4M-R-2.4GHz",
+          "AIR-ANT2535SDW-R-2.4GHz",
+          "AIR-ANT2535SDW-RS-2.4GHz",
+          "AIR-ANT2513P4M-N-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "AP9163E",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "CW-ANT-O1-NS-00-5GHz",
+          "CW-ANT-D1-NS-00-5GHz"
+        ]
+      },
+      {
+        "band": "6",
+        "names": [
+          "CW-ANT-O1-NS-00-6GHz",
+          "CW-ANT-D1-NS-00-6GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "CW-ANT-O1-NS-00-2.4GHz",
+          "CW-ANT-D1-NS-00-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "AP3700E",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "AIR-ANT2524DB-R-5GHz",
+          "AIR-ANT2524DW-R-5GHz",
+          "AIR-ANT2524DG-R-5GHz",
+          "AIR-ANT2566P4W-R-5GHz",
+          "AIR-ANT2524V4C-R-5GHz",
+          "AIR-ANT2544V4M-R-5GHz",
+          "AIR-ANT2535SDW-R-5GHz",
+          "AIR-ANT2566D4M-R-5GHz",
+          "AIR-ANT2524DW-RS-5GHz",
+          "AIR-ANT2524V4C-RS-5GHz",
+          "AIR-ANT2535SDW-RS-5GHz",
+          "AIR-ANT2544V4M-RS-5GHz",
+          "AIR-ANT2566D4M-RS-5GHz",
+          "AIR-ANT2566P4W-RS-5GHz",
+          "AIR-ANT2544V4M-R8-5GHz",
+          "AIR-ANT2513P4M-N-5GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "AIR-ANT2524DB-R-2.4GHz",
+          "AIR-ANT2524DW-R-2.4GHz",
+          "AIR-ANT2524DG-R-2.4GHz",
+          "AIR-ANT2566P4W-R-2.4GHz",
+          "AIR-ANT2524V4C-R-2.4GHz",
+          "AIR-ANT2544V4M-R-2.4GHz",
+          "AIR-ANT2535SDW-R-2.4GHz",
+          "AIR-ANT2566D4M-R-2.4GHz",
+          "AIR-ANT2524DW-RS-2.4GHz",
+          "AIR-ANT2524V4C-RS-2.4GHz",
+          "AIR-ANT2535SDW-RS-2.4GHz",
+          "AIR-ANT2544V4M-RS-2.4GHz",
+          "AIR-ANT2566D4M-RS-2.4GHz",
+          "AIR-ANT2566P4W-RS-2.4GHz",
+          "AIR-ANT2544V4M-R8-2.4GHz",
+          "AIR-ANT2513P4M-N-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "AP3700I",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "Internal-3700-5GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "Internal-3700-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "AP1520",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "AIR-ANT5175V-N",
+          "AIR-ANT58G10SSA",
+          "CUSH-S54717P",
+          "CUSH-S49014WP",
+          "AIR-ANT5114P-N",
+          "AIR-ANT5117S-N",
+          "AIR-ANT2480V-N",
+          "AIR-ANT2450V-N",
+          "AIR-ANT5180V-N",
+          "AIR-ANT5140V-N",
+          "AIR-ANT5150VG-N",
+          "AIR-ANT5150HG-N",
+          "AIR-ANT5114P2M-N",
+          "AIR-ANT2547V-N-5GHz",
+          "AIR-ANT2547VG-N-5GHz",
+          "AIR-ANT2568VG-N-5GHz",
+          "AIR-ANT2588P3M-N-5GHz",
+          "AIR-ANT2547VG-NS-5GHz",
+          "AIR-ANT2568VG-NS-5GHz",
+          "AIR-ANT2588P4M-NS-5GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "AIR-ANT2455V",
+          "CUSH-S2406BP",
+          "AIR-ANT2450V-N",
+          "AIR-ANT2480V-N",
+          "AIR-ANT2420V-N",
+          "AIR-ANT2450VG-N",
+          "AIR-ANT2450HG-N",
+          "AIR-ANT2413P2M-N",
+          "AIR-ANT2547V-N-2.4GHz",
+          "AIR-ANT2547VG-N-2.4GHz",
+          "AIR-ANT2568VG-N-2.4GHz",
+          "AIR-ANT2588P3M-N-2.4GHz",
+          "AIR-ANT2547VG-NS-2.4GHz",
+          "AIR-ANT2568VG-NS-2.4GHz",
+          "AIR-ANT2588P4M-NS-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "AP3700P",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "AIR-ANT2524DB-R-5GHz",
+          "AIR-ANT2524DW-R-5GHz",
+          "AIR-ANT2524DG-R-5GHz",
+          "AIR-ANT2566P4W-R-5GHz",
+          "AIR-ANT2524V4C-R-5GHz",
+          "AIR-ANT2544V4M-R-5GHz",
+          "AIR-ANT2513P4M-N-5GHz",
+          "AIR-ANT2535SDW-R-5GHz",
+          "AIR-ANT2566D4M-R-5GHz",
+          "AIR-ANT2513P4M-NS-5GHz",
+          "AIR-ANT2524DW-RS-5GHz",
+          "AIR-ANT2524V4C-RS-5GHz",
+          "AIR-ANT2535SDW-RS-5GHz",
+          "AIR-ANT2544V4M-RS-5GHz",
+          "AIR-ANT2566D4M-RS-5GHz",
+          "AIR-ANT2566P4W-RS-5GHz",
+          "AIR-ANT2544V4M-R8-5GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "AIR-ANT2524DB-R-2.4GHz",
+          "AIR-ANT2524DW-R-2.4GHz",
+          "AIR-ANT2524DG-R-2.4GHz",
+          "AIR-ANT2566P4W-R-2.4GHz",
+          "AIR-ANT2524V4C-R-2.4GHz",
+          "AIR-ANT2544V4M-R-2.4GHz",
+          "AIR-ANT2513P4M-N-2.4GHz",
+          "AIR-ANT2535SDW-R-2.4GHz",
+          "AIR-ANT2566D4M-R-2.4GHz",
+          "AIR-ANT2513P4M-NS-2.4GHz",
+          "AIR-ANT2524DW-RS-2.4GHz",
+          "AIR-ANT2524V4C-RS-2.4GHz",
+          "AIR-ANT2535SDW-RS-2.4GHz",
+          "AIR-ANT2544V4M-RS-2.4GHz",
+          "AIR-ANT2566D4M-RS-2.4GHz",
+          "AIR-ANT2566P4W-RS-2.4GHz",
+          "AIR-ANT2544V4M-R8-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "AP1850I",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "Internal-1850-5GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "Internal-1850-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "AP5312",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "AIR-ANT1000",
+          "AIR-ANT5135D-R",
+          "AIR-ANT5145V-R",
+          "AIR-ANT5160V-R",
+          "AIR-ANT5170V-R",
+          "AIR-ANT5195V-R",
+          "CUSH-S5157WP",
+          "CUSH-S24516DBP",
+          "AIR-ANT5135DB-R",
+          "AIR-ANT5135DW-R",
+          "AIR-ANT5135DG-R"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "AIR-ANT1000",
+          "AIR-ANT4941",
+          "AIR-ANT1728",
+          "AIR-ANT2012",
+          "AIR-ANT1729",
+          "AIR-ANT5959",
+          "AIR-ANT2506",
+          "AIR-ANT3213",
+          "AIR-ANT2460",
+          "AIR-ANT2465",
+          "AIR-ANT2485",
+          "CUSH-S24516DBP",
+          "AIR-ANT24120",
+          "AIR-ANT2414S-R",
+          "AIR-ANT1949",
+          "AIR-ANT2422DB-R",
+          "AIR-ANT2422DW-R",
+          "AIR-ANT2422DG-R",
+          "AIR-ANT24020V-R",
+          "AIR-ANT2452V-R"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "AP9115E",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "AIR-ANT2524DB-R-5GHz",
+          "AIR-ANT2524DG-R-5GHz",
+          "AIR-ANT2524DW-R-5GHz",
+          "AIR-ANT2535SDW-R-5GHz",
+          "AIR-ANT2566P4W-R-5GHz",
+          "AIR-ANT2524V4C-R-5GHz",
+          "AIR-ANT2544V4M-R-5GHz",
+          "AIR-ANT2566D4M-R-5GHz",
+          "AIR-ANT2524DW-RS-5GHz",
+          "AIR-ANT2524V4C-RS-5GHz",
+          "AIR-ANT2535SDW-RS-5GHz",
+          "AIR-ANT2544V4M-RS-5GHz",
+          "AIR-ANT2566D4M-RS-5GHz",
+          "AIR-ANT2566P4W-RS-5GHz",
+          "AIR-ANT2544V4M-R8-5GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "AIR-ANT2524DB-R-2.4GHz",
+          "AIR-ANT2524DG-R-2.4GHz",
+          "AIR-ANT2524DW-R-2.4GHz",
+          "AIR-ANT2535SDW-R-2.4GHz",
+          "AIR-ANT2566P4W-R-2.4GHz",
+          "AIR-ANT2524V4C-R-2.4GHz",
+          "AIR-ANT2544V4M-R-2.4GHz",
+          "AIR-ANT2566D4M-R-2.4GHz",
+          "AIR-ANT2524DW-RS-2.4GHz",
+          "AIR-ANT2524V4C-RS-2.4GHz",
+          "AIR-ANT2535SDW-RS-2.4GHz",
+          "AIR-ANT2544V4M-RS-2.4GHz",
+          "AIR-ANT2566D4M-RS-2.4GHz",
+          "AIR-ANT2566P4W-RS-2.4GHz",
+          "AIR-ANT2544V4M-R8-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "AP1815I",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "Internal-1815I-5GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "Internal-1815I-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "AP9115I",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "Internal-9115-5GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "Internal-9115-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "AP9166I",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "1_Internal-CW9166I-x-5GHz",
+          "2_Internal-CW9166I-x-Dual-5GHz"
+        ]
+      },
+      {
+        "band": "6",
+        "names": [
+          "Internal-CW9166I-x-Dual-6GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "Internal-CW9166I-x-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "AP9130E",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "C-ANT9101-5GHz",
+          "C-ANT9102-5GHz",
+          "C-ANT9103-5GHz",
+          "C-ANT9101-Single-5GHz",
+          "C-ANT9102-Single-5GHz",
+          "C-ANT9103-Single-5GHz",
+          "C-ANT9104-5GHz",
+          "C-ANT9104-D0-5GHz",
+          "C-ANT9104-DP10-5GHz",
+          "C-ANT9104-DP20-5GHz",
+          "C-ANT9104-Single-5GHz",
+          "C-ANT9104-Single-D0-5GHz",
+          "C-ANT9104-Single-DN10-5GHz",
+          "C-ANT9104-Single-DN20-5GHz",
+          "AIR-ANT2566P4W-R-5GHz",
+          "AIR-ANT2524V4C-R-5GHz",
+          "AIR-ANT2544V4M-R-5GHz",
+          "AIR-ANT2566D4M-R-5GHz",
+          "AIR-ANT2513P4M-N-5GHz",
+          "AIR-ANT2524V4C-RS-5GHz",
+          "AIR-ANT2544V4M-RS-5GHz",
+          "AIR-ANT2566D4M-RS-5GHz",
+          "AIR-ANT2566P4W-RS-5GHz",
+          "AIR-ANT2513P4M-NS-5GHz",
+          "AIR-ANT2544V4M-R8-5GHz",
+          "AIR-ANT2524DB-R-5GHz",
+          "AIR-ANT2524DG-R-5GHz",
+          "AIR-ANT2524DW-R-5GHz",
+          "AIR-ANT2535SDW-R-5GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "C-ANT9101-2.4GHz",
+          "C-ANT9102-2.4GHz",
+          "C-ANT9103-2.4GHz",
+          "C-ANT9101-BT-2.4GHz",
+          "C-ANT9102-BT-2.4GHz",
+          "C-ANT9103-BT-2.4GHz",
+          "C-ANT9104-2.4GHz",
+          "AIR-ANT2566P4W-R-2.4GHz",
+          "AIR-ANT2524V4C-R-2.4GHz",
+          "AIR-ANT2544V4M-R-2.4GHz",
+          "AIR-ANT2566D4M-R-2.4GHz",
+          "AIR-ANT2513P4M-N-2.4GHz",
+          "AIR-ANT2524V4C-RS-2.4GHz",
+          "AIR-ANT2544V4M-RS-2.4GHz",
+          "AIR-ANT2566D4M-RS-2.4GHz",
+          "AIR-ANT2566P4W-RS-2.4GHz",
+          "AIR-ANT2513P4M-NS-2.4GHz",
+          "AIR-ANT2544V4M-R8-2.4GHz",
+          "AIR-ANT2524DB-R-2.4GHz",
+          "AIR-ANT2524DG-R-2.4GHz",
+          "AIR-ANT2524DW-R-2.4GHz",
+          "AIR-ANT2535SDW-R-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "AP9178I",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "1_Internal-CW9178-x-5GHz",
+          "2_Internal-CW9178-x-Single-5GHz"
+        ]
+      },
+      {
+        "band": "6",
+        "names": [
+          "Internal-CW9178-x-6GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "Internal-CW9178-x-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "AP1815M",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "Internal-1815M-5GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "Internal-1815M-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "AP9130I",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "1_Internal-9130-5GHz",
+          "2_Internal-9130-Single-5GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "Internal-9130-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "AP801AGN",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "AIR-ANTM2050D-R-5GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "AIR-ANTM2050D-R-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "AP1815W",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "Internal-1815W-5GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "Internal-1815W-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "AP1815T",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "Internal-1815T-5GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "Internal-1815T-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "AP2800E",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "AIR-ANT2524DB-R-5GHz",
+          "AIR-ANT2524DW-R-5GHz",
+          "AIR-ANT2524DG-R-5GHz",
+          "AIR-ANT2566P4W-R-5GHz",
+          "AIR-ANT2524V4C-R-5GHz",
+          "AIR-ANT2544V4M-R-5GHz",
+          "AIR-ANT2535SDW-R-5GHz",
+          "AIR-ANT2566D4M-R-5GHz",
+          "AIR-ANT2544V4M-R8-5GHz",
+          "AIR-ANT2524DW-RS-5GHz",
+          "AIR-ANT2524V4C-RS-5GHz",
+          "AIR-ANT2535SDW-RS-5GHz",
+          "AIR-ANT2544V4M-RS-5GHz",
+          "AIR-ANT2566D4M-RS-5GHz",
+          "AIR-ANT2566P4W-RS-5GHz",
+          "AIR-ANT2513P4M-N-5GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "AIR-ANT2524DB-R-2.4GHz",
+          "AIR-ANT2524DW-R-2.4GHz",
+          "AIR-ANT2524DG-R-2.4GHz",
+          "AIR-ANT2566P4W-R-2.4GHz",
+          "AIR-ANT2524V4C-R-2.4GHz",
+          "AIR-ANT2544V4M-R-2.4GHz",
+          "AIR-ANT2535SDW-R-2.4GHz",
+          "AIR-ANT2566D4M-R-2.4GHz",
+          "AIR-ANT2544V4M-R8-2.4GHz",
+          "AIR-ANT2524DW-RS-2.4GHz",
+          "AIR-ANT2524V4C-RS-2.4GHz",
+          "AIR-ANT2535SDW-RS-2.4GHz",
+          "AIR-ANT2544V4M-RS-2.4GHz",
+          "AIR-ANT2566D4M-RS-2.4GHz",
+          "AIR-ANT2566P4W-RS-2.4GHz",
+          "AIR-ANT2513P4M-N-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "AP2800I",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "Internal-2800-5GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "Internal-2800-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "AP1505",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "AIR-ANT5175V-N",
+          "AIR-ANT58G10SSA",
+          "CUSH-S54717P",
+          "CUSH-S49014WP",
+          "AIR-ANT5140V-N",
+          "AIR-ANT5150VG-N",
+          "AIR-ANT5150HG-N",
+          "AIR-ANT5180V-N",
+          "AIR-ANT5114P-N",
+          "AIR-ANT5114P2M-N",
+          "AIR-ANT2547V-N-5GHz",
+          "AIR-ANT2547VG-N-5GHz",
+          "AIR-ANT2568VG-N-5GHz",
+          "AIR-ANT2588P3M-N-5GHz",
+          "AIR-ANT2547VG-NS-5GHz",
+          "AIR-ANT2568VG-NS-5GHz",
+          "AIR-ANT2588P4M-NS-5GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "AIR-ANT2455V",
+          "CUSH-S2406BP",
+          "AIR-ANT2450V-N",
+          "AIR-ANT2480V-N",
+          "AIR-ANT2450VG-N",
+          "AIR-ANT2450HG-N",
+          "AIR-ANT2413P2M-N",
+          "AIR-ANT2547V-N-2.4GHz",
+          "AIR-ANT2547VG-N-2.4GHz",
+          "AIR-ANT2568VG-N-2.4GHz",
+          "AIR-ANT2588P3M-N-2.4GHz",
+          "AIR-ANT2547VG-NS-2.4GHz",
+          "AIR-ANT2568VG-NS-2.4GHz",
+          "AIR-ANT2588P4M-NS-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "AP1500",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "AIR-ANT5175V-N",
+          "AIR-ANT58G10SSA",
+          "CUSH-S54717P",
+          "CUSH-S49014WP",
+          "AIR-ANT5114P-N",
+          "AIR-ANT5117S-N",
+          "AIR-ANT5140V-N",
+          "AIR-ANT5150VG-N",
+          "AIR-ANT5150HG-N",
+          "AIR-ANT5180V-N",
+          "AIR-ANT5114P2M-N",
+          "AIR-ANT2547V-N-5GHz",
+          "AIR-ANT2547VG-N-5GHz",
+          "AIR-ANT2568VG-N-5GHz",
+          "AIR-ANT2588P3M-N-5GHz",
+          "AIR-ANT2547VG-NS-5GHz",
+          "AIR-ANT2568VG-NS-5GHz",
+          "AIR-ANT2588P4M-NS-5GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "AIR-ANT2455V",
+          "CUSH-S2406BP",
+          "AIR-ANT2450V-N",
+          "AIR-ANT2480V-N",
+          "AIR-ANT2450VG-N",
+          "AIR-ANT2450HG-N",
+          "AIR-ANT2413P2M-N",
+          "AIR-ANT2547V-N-2.4GHz",
+          "AIR-ANT2547VG-N-2.4GHz",
+          "AIR-ANT2568VG-N-2.4GHz",
+          "AIR-ANT2588P3M-N-2.4GHz",
+          "AIR-ANT2547VG-NS-2.4GHz",
+          "AIR-ANT2568VG-NS-2.4GHz",
+          "AIR-ANT2588P4M-NS-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "APIW6300AC",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "AIR-ANT5180V-N",
+          "AIR-ANT5150HG-N",
+          "AIR-ANT5150VG-N",
+          "AIR-ANT5114P2M-N",
+          "AIR-ANT2547V-N-5GHz",
+          "AIR-ANT2547VG-N-5GHz",
+          "AIR-ANT2568VG-N-5GHz",
+          "AIR-ANT2588P3M-N-5GHz",
+          "AIR-ANT2513P4M-N-5GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "AIR-ANT2450V-N",
+          "AIR-ANT2480V-N",
+          "AIR-ANT2450HG-N",
+          "AIR-ANT2450VG-N",
+          "AIR-ANT2413P2M-N",
+          "AIR-ANT2547V-N-2.4GHz",
+          "AIR-ANT2547VG-N-2.4GHz",
+          "AIR-ANT2568VG-N-2.4GHz",
+          "AIR-ANT2588P3M-N-2.4GHz",
+          "AIR-ANT2513P4M-N-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "AP9176D1",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "1_Internal-CW9176D-x-5GHz",
+          "0_Internal-CW9176D-x-Dual-5GHz"
+        ]
+      },
+      {
+        "band": "6",
+        "names": [
+          "Internal-CW9176D-x-6GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "Internal-CW9176D-x-Dual-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "APIW6300DCW",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "AIR-ANT5180V-N",
+          "AIR-ANT5150HG-N",
+          "AIR-ANT5150VG-N",
+          "AIR-ANT5114P2M-N",
+          "AIR-ANT2547V-N-5GHz",
+          "AIR-ANT2547VG-N-5GHz",
+          "AIR-ANT2568VG-N-5GHz",
+          "AIR-ANT2588P3M-N-5GHz",
+          "AIR-ANT2513P4M-N-5GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "AIR-ANT2450V-N",
+          "AIR-ANT2480V-N",
+          "AIR-ANT2450HG-N",
+          "AIR-ANT2450VG-N",
+          "AIR-ANT2413P2M-N",
+          "AIR-ANT2547V-N-2.4GHz",
+          "AIR-ANT2547VG-N-2.4GHz",
+          "AIR-ANT2568VG-N-2.4GHz",
+          "AIR-ANT2588P3M-N-2.4GHz",
+          "AIR-ANT2513P4M-N-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "AP702W",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "Internal-702W-5GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "Internal-702W-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "AP2700E",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "AIR-ANT2524DB-R-5GHz",
+          "AIR-ANT2524DW-R-5GHz",
+          "AIR-ANT2524DG-R-5GHz",
+          "AIR-ANT2566P4W-R-5GHz",
+          "AIR-ANT2524V4C-R-5GHz",
+          "AIR-ANT2544V4M-R-5GHz",
+          "AIR-ANT2535SDW-R-5GHz",
+          "AIR-ANT2566D4M-R-5GHz",
+          "AIR-ANT2524DW-RS-5GHz",
+          "AIR-ANT2524V4C-RS-5GHz",
+          "AIR-ANT2535SDW-RS-5GHz",
+          "AIR-ANT2544V4M-RS-5GHz",
+          "AIR-ANT2566D4M-RS-5GHz",
+          "AIR-ANT2566P4W-RS-5GHz",
+          "AIR-ANT2544V4M-R8-5GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "AIR-ANT2524DB-R-2.4GHz",
+          "AIR-ANT2524DW-R-2.4GHz",
+          "AIR-ANT2524DG-R-2.4GHz",
+          "AIR-ANT2566P4W-R-2.4GHz",
+          "AIR-ANT2524V4C-R-2.4GHz",
+          "AIR-ANT2544V4M-R-2.4GHz",
+          "AIR-ANT2535SDW-R-2.4GHz",
+          "AIR-ANT2566D4M-R-2.4GHz",
+          "AIR-ANT2524DW-RS-2.4GHz",
+          "AIR-ANT2524V4C-RS-2.4GHz",
+          "AIR-ANT2535SDW-RS-2.4GHz",
+          "AIR-ANT2544V4M-RS-2.4GHz",
+          "AIR-ANT2566D4M-RS-2.4GHz",
+          "AIR-ANT2566P4W-RS-2.4GHz",
+          "AIR-ANT2544V4M-R8-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "APIW9165E",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "AIR-ANT2547V-NS-5GHz",
+          "AIR-ANT2588P4M-NS-5GHz",
+          "AIR-ANT5114P2M-NS",
+          "AIR-ANT2568VG-NS-5GHz",
+          "AIR-ANT2513P4M-NS-5GHz",
+          "IW-ANT-OMM-53-N-5GHz",
+          "IW-ANT-SKD-513-Q-5GHz",
+          "IW-ANT-SKS-514-Q-5GHz",
+          "IW-ANT-PNL-59-N-5GHz",
+          "IW-ANT-OMH-2567-N-x-TRI-5GHz",
+          "IW-ANT-OMV-2567-N-x-TRI-5GHz",
+          "W-ANTM2050D-RPSMA-5GHz",
+          "AIR-ANT5180V-N",
+          "IW-ANT-PNL-515-N-5GHz",
+          "IW-ANT-OMV-2567-N-x-TRI-5GHz",
+          "IW-ANT-OMH-2567-N-x-TRI-5GHz"
+        ]
+      },
+      {
+        "band": "6",
+        "names": [
+          "IW-ANT-OMV-2567-N-x-TRI-6GHz",
+          "IW-ANT-OMH-2567-N-x-TRI-6GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "Other"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "AP2700I",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "Internal-2700-5GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "Internal-2700-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "AP9117I",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "Internal-9117-5GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "Internal-9117-Dual-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "AP9105I",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "Internal-C9105AXI-x-5GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "Internal-C9105AXI-x-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "AP1530E",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "AIR-ANT5180V-N",
+          "AIR-ANT5114P2M-N",
+          "AIR-ANT2547V-N-5GHz",
+          "AIR-ANT2588P3M-N-5GHz",
+          "AIR-ANT2547VG-N-5GHz",
+          "AIR-ANT5140V-N",
+          "AIR-ANT5150VG-N",
+          "AIR-ANT5150HG-N",
+          "AIR-ANT5114P-N",
+          "AIR-ANT2547VG-N-5GHz",
+          "AIR-ANT2568VG-N-5GHz",
+          "AIR-ANT2547VG-NS-5GHz",
+          "AIR-ANT2568VG-NS-5GHz",
+          "AIR-ANT2588P4M-NS-5GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "AIR-ANT2420V-N",
+          "AIR-ANT2450V-N",
+          "AIR-ANT2480V-N",
+          "AIR-ANT2413P2M-N",
+          "AIR-ANT2455V",
+          "AIR-ANT2547V-N-2.4GHz",
+          "AIR-ANT2588P3M-N-2.4GHz",
+          "AIR-ANT2547VG-N-2.4GHz",
+          "AIR-ANT2547VG-N-2.4GHz",
+          "AIR-ANT2568VG-N-2.4GHz",
+          "AIR-ANT2547VG-NS-2.4GHz",
+          "AIR-ANT2568VG-NS-2.4GHz",
+          "AIR-ANT2588P4M-NS-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "AP3600E",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "AIR-ANT2524DB-R-5GHz",
+          "AIR-ANT2524DW-R-5GHz",
+          "AIR-ANT2524DG-R-5GHz",
+          "AIR-ANT2566P4W-R-5GHz",
+          "AIR-ANT2524V4C-R-5GHz",
+          "AIR-ANT2544V4M-R-5GHz",
+          "AIR-ANT2524DW-RS-5GHz",
+          "AIR-ANT2524V4C-RS-5GHz",
+          "AIR-ANT2535SDW-RS-5GHz",
+          "AIR-ANT2544V4M-RS-5GHz",
+          "AIR-ANT2566D4M-RS-5GHz",
+          "AIR-ANT2566P4W-RS-5GHz",
+          "AIR-ANT2535SDW-R-5GHz",
+          "AIR-ANT2544V4M-R8-5GHz",
+          "AIR-ANT2566D4M-R-5GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "AIR-ANT2524DB-R-2.4GHz",
+          "AIR-ANT2524DW-R-2.4GHz",
+          "AIR-ANT2524DG-R-2.4GHz",
+          "AIR-ANT2566P4W-R-2.4GHz",
+          "AIR-ANT2524V4C-R-2.4GHz",
+          "AIR-ANT2544V4M-R-2.4GHz",
+          "AIR-ANT2524DW-RS-2.4GHz",
+          "AIR-ANT2524V4C-RS-2.4GHz",
+          "AIR-ANT2535SDW-RS-2.4GHz",
+          "AIR-ANT2544V4M-RS-2.4GHz",
+          "AIR-ANT2566D4M-RS-2.4GHz",
+          "AIR-ANT2566P4W-RS-2.4GHz",
+          "AIR-ANT2535SDW-R-2.4GHz",
+          "AIR-ANT2544V4M-R8-2.4GHz",
+          "AIR-ANT2566D4M-R-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "AP9120E",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "AIR-ANT2524DB-R-5GHz",
+          "AIR-ANT2524DG-R-5GHz",
+          "AIR-ANT2524DW-R-5GHz",
+          "AIR-ANT2535SDW-R-5GHz",
+          "AIR-ANT2566P4W-R-5GHz",
+          "AIR-ANT2524V4C-R-5GHz",
+          "AIR-ANT2544V4M-R-5GHz",
+          "AIR-ANT2547VG-NS-5GHz",
+          "AIR-ANT2568VG-NS-5GHz",
+          "AIR-ANT2566D4M-R-5GHz",
+          "AIR-ANT2513P4M-N-5GHz",
+          "AIR-ANT2524DW-RS-5GHz",
+          "AIR-ANT2566P4W-RS-5GHz",
+          "AIR-ANT2524V4C-RS-5GHz",
+          "AIR-ANT2544V4M-RS-5GHz",
+          "AIR-ANT2566D4M-RS-5GHz",
+          "AIR-ANT2535SDW-RS-5GHz",
+          "AIR-ANT2544V4M-R8-5GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "AIR-ANT2524DB-R-2.4GHz",
+          "AIR-ANT2524DG-R-2.4GHz",
+          "AIR-ANT2524DW-R-2.4GHz",
+          "AIR-ANT2535SDW-R-2.4GHz",
+          "AIR-ANT2566P4W-R-2.4GHz",
+          "AIR-ANT2524V4C-R-2.4GHz",
+          "AIR-ANT2544V4M-R-2.4GHz",
+          "AIR-ANT2547VG-NS-2.4GHz",
+          "AIR-ANT2568VG-NS-2.4GHz",
+          "AIR-ANT2566D4M-R-2.4GHz",
+          "AIR-ANT2513P4M-N-2.4GHz",
+          "AIR-ANT2524DW-RS-2.4GHz",
+          "AIR-ANT2566P4W-RS-2.4GHz",
+          "AIR-ANT2524V4C-RS-2.4GHz",
+          "AIR-ANT2544V4M-RS-2.4GHz",
+          "AIR-ANT2566D4M-RS-2.4GHz",
+          "AIR-ANT2535SDW-RS-2.4GHz",
+          "AIR-ANT2544V4M-R8-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "AP3600I",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "Internal-3600-5GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "Internal-3600-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "AP1542D",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "Internal-1542D-5GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "Internal-1542D-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "AP9120I",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "0_Internal-9120-Dual-5GHz",
+          "1_Internal-9120-5GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "Internal-9120-Dual-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "AP9120P",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "AIR-ANT2524DB-R-5GHz",
+          "AIR-ANT2524DG-R-5GHz",
+          "AIR-ANT2524DW-R-5GHz",
+          "AIR-ANT2535SDW-R-5GHz",
+          "AIR-ANT2566P4W-R-5GHz",
+          "AIR-ANT2524V4C-R-5GHz",
+          "AIR-ANT2544V4M-R-5GHz",
+          "AIR-ANT2566D4M-R-5GHz",
+          "AIR-ANT2513P4M-N-5GHz",
+          "AIR-ANT2513P4M-NS-5GHz",
+          "AIR-ANT2524DW-RS-5GHz",
+          "AIR-ANT2524V4C-RS-5GHz",
+          "AIR-ANT2535SDW-RS-5GHz",
+          "AIR-ANT2544V4M-RS-5GHz",
+          "AIR-ANT2566D4M-RS-5GHz",
+          "AIR-ANT2566P4W-RS-5GHz",
+          "AIR-ANT2544V4M-R8-5GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "AIR-ANT2524DB-R-2.4GHz",
+          "AIR-ANT2524DG-R-2.4GHz",
+          "AIR-ANT2524DW-R-2.4GHz",
+          "AIR-ANT2535SDW-R-2.4GHz",
+          "AIR-ANT2566P4W-R-2.4GHz",
+          "AIR-ANT2524V4C-R-2.4GHz",
+          "AIR-ANT2544V4M-R-2.4GHz",
+          "AIR-ANT2566D4M-R-2.4GHz",
+          "AIR-ANT2513P4M-N-2.4GHz",
+          "AIR-ANT2513P4M-NS-2.4GHz",
+          "AIR-ANT2524DW-RS-2.4GHz",
+          "AIR-ANT2524V4C-RS-2.4GHz",
+          "AIR-ANT2535SDW-RS-2.4GHz",
+          "AIR-ANT2544V4M-RS-2.4GHz",
+          "AIR-ANT2566D4M-RS-2.4GHz",
+          "AIR-ANT2566P4W-RS-2.4GHz",
+          "AIR-ANT2544V4M-R8-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "AP1570I",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "Internal-1570-5GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "Internal-1570-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "AP1542I",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "Internal-1542I-5GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "Internal-1542I-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "AP1530I",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "Internal-1530-5GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "Internal-1530-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "AP1570E",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "AIR-ANT2547VG-N-5GHz",
+          "AIR-ANT2568VG-N-5GHz",
+          "AIR-ANT2588P3M-N-5GHz",
+          "AIR-ANT5140V-N",
+          "AIR-ANT5180V-N",
+          "AIR-ANT5114P2M-N",
+          "AIR-ANT5150VG-N",
+          "AIR-ANT5150HG-N",
+          "AIR-ANT5114P-N",
+          "AIR-ANT2547V-N-5GHz",
+          "AIR-ANT2547VG-NS-5GHz",
+          "AIR-ANT2568VG-NS-5GHz",
+          "AIR-ANT2588P4M-NS-5GHz",
+          "AIR-ANT2513P4M-N-5GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "AIR-ANT2547VG-N-2.4GHz",
+          "AIR-ANT2568VG-N-2.4GHz",
+          "AIR-ANT2588P3M-N-2.4GHz",
+          "AIR-ANT2420V-N",
+          "AIR-ANT2450V-N",
+          "AIR-ANT2480V-N",
+          "AIR-ANT2413P2M-N",
+          "AIR-ANT2450VG-N",
+          "AIR-ANT2450HG-N",
+          "AIR-ANT2455V",
+          "AIR-ANT2547V-N-2.4GHz",
+          "AIR-ANT2547VG-NS-2.4GHz",
+          "AIR-ANT2568VG-NS-2.4GHz",
+          "AIR-ANT2588P4M-NS-2.4GHz",
+          "AIR-ANT2513P4M-N-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "AP3600P",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "AIR-ANT2524DB-R-5GHz",
+          "AIR-ANT2524DW-R-5GHz",
+          "AIR-ANT2524DG-R-5GHz",
+          "AIR-ANT2566P4W-R-5GHz",
+          "AIR-ANT2524V4C-R-5GHz",
+          "AIR-ANT2544V4M-R-5GHz",
+          "AIR-ANT2535SDW-R-5GHz",
+          "AIR-ANT2513P4M-N-5GHz",
+          "AIR-ANT2513P4M-NS-5GHz",
+          "AIR-ANT2524DW-RS-5GHz",
+          "AIR-ANT2524V4C-RS-5GHz",
+          "AIR-ANT2535SDW-RS-5GHz",
+          "AIR-ANT2544V4M-RS-5GHz",
+          "AIR-ANT2566D4M-RS-5GHz",
+          "AIR-ANT2566P4W-RS-5GHz",
+          "AIR-ANT2544V4M-R8-5GHz",
+          "AIR-ANT2566D4M-R-5GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "AIR-ANT2524DB-R-2.4GHz",
+          "AIR-ANT2524DW-R-2.4GHz",
+          "AIR-ANT2524DG-R-2.4GHz",
+          "AIR-ANT2566P4W-R-2.4GHz",
+          "AIR-ANT2524V4C-R-2.4GHz",
+          "AIR-ANT2544V4M-R-2.4GHz",
+          "AIR-ANT2535SDW-R-2.4GHz",
+          "AIR-ANT2513P4M-N-2.4GHz",
+          "AIR-ANT2513P4M-NS-2.4GHz",
+          "AIR-ANT2524DW-RS-2.4GHz",
+          "AIR-ANT2524V4C-RS-2.4GHz",
+          "AIR-ANT2535SDW-RS-2.4GHz",
+          "AIR-ANT2544V4M-RS-2.4GHz",
+          "AIR-ANT2566D4M-RS-2.4GHz",
+          "AIR-ANT2566P4W-RS-2.4GHz",
+          "AIR-ANT2544V4M-R8-2.4GHz",
+          "AIR-ANT2566D4M-R-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "AP1600I",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "Internal-1602-5GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "Internal-1602-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "CW9174I",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "Internal-CW9174I-x-5GHz"
+        ]
+      },
+      {
+        "band": "6",
+        "names": [
+          "2_Internal-CW9174I-x-Dual-6GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "0_Internal-CW9174I-x-2.4GHz",
+          "2_Internal-CW9174I-x-Dual-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "AP702I",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "Internal-702-5GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "Internal-702-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "AP1830I",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "Internal-1830-5GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "Internal-1830-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "APIW9165DH",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "Internal-IW9165D-x-5GHz",
+          "AIR-ANT2547V-NS-5GHz",
+          "AIR-ANT2568VG-NS-5GHz",
+          "AIR-ANT5180V-N",
+          "AIR-ANT5114P2M-NS",
+          "IW-ANT-PNL-515-N-5GHz",
+          "IW-ANT-OMV-2567-N-x-TRI-5GHz",
+          "IW-ANT-OMH-2567-N-x-TRI-5GHz"
+        ]
+      },
+      {
+        "band": "6",
+        "names": [
+          "IW-ANT-OMV-2567-N-x-TRI-6GHz",
+          "IW-ANT-OMH-2567-N-x-TRI-6GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "Other"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "AP1600E",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "AIR-ANT2524DB-R-5GHz",
+          "AIR-ANT2524DW-R-5GHz",
+          "AIR-ANT2524DG-R-5GHz",
+          "AIR-ANT2566P4W-R-5GHz",
+          "AIR-ANT2524V4C-R-5GHz",
+          "AIR-ANT2544V4M-R-5GHz",
+          "AIR-ANT2535SDW-R-5GHz",
+          "AIR-ANT2535SDW-RS-5GHz",
+          "AIR-ANT2513P4M-N-5GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "AIR-ANT2524DB-R-2.4GHz",
+          "AIR-ANT2524DW-R-2.4GHz",
+          "AIR-ANT2524DG-R-2.4GHz",
+          "AIR-ANT2566P4W-R-2.4GHz",
+          "AIR-ANT2524V4C-R-2.4GHz",
+          "AIR-ANT2544V4M-R-2.4GHz",
+          "AIR-ANT2535SDW-R-2.4GHz",
+          "AIR-ANT2535SDW-RS-2.4GHz",
+          "AIR-ANT2513P4M-N-2.4GHz"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "AP802GN",
+    "antennaPatterns": [
+      {
+        "band": "2.4",
+        "names": [
+          "Internal-802.11"
+        ]
+      }
+    ]
+  },
+  {
+    "apType": "AP702E",
+    "antennaPatterns": [
+      {
+        "band": "5",
+        "names": [
+          "External-702-5GHz"
+        ]
+      },
+      {
+        "band": "2.4",
+        "names": [
+          "External-702-2.4GHz"
+        ]
+      }
+    ]
+  }
+]
