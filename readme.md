@@ -4,93 +4,70 @@ Python automation tool for managing Cisco Catalyst Center Access Point locations
 
 ## Features
 
-- Two operation modes for different AP location management scenarios
-- Bulk AP processing from CSV files
-- Automatic device UUID and site ID lookup
-- Coordinate-based positioning (X, Y)
-- Comprehensive task monitoring and error handling
-- Detailed CSV output with status tracking for all operations
+- Two operation modes for AP location/position workflows
+- Bulk AP processing from CSV input
+- Automatic device/site lookups and task monitoring
+- Position update support with X/Y/Z coordinates
+- Uses the shared client implementation from shared_utils/catc_restapi_lib.py
+- Saves supported AP model data to map_supported_ap_data.json
 
 ## Requirements
 
 - Python 3.x
-- Cisco Catalyst Center (DNA Center) access
-- Required Python packages: requests, urllib3
+- Cisco Catalyst Center access
+- Python packages in requirements.txt
 
 ## Installation
 
-`
-pip install requests urllib3
-`
-or
-`
-pip install -r .\requirements.txt
-`
+```bash
+pip install -r requirements.txt
+```
 
 ## Operation Modes
 
-### 1. Move AP to New Map (`move_new_map`)
-Moves APs to new floor maps after location changes.
+### 1. Move AP Location (move_ap_location)
 
-**Workflow:**
-1. Lookup device UUIDs and new site IDs
-2. Unassign devices from current sites
-3. Assign devices to new sites/floors
-4. Retrieve AP positions from new floors
-5. Update AP positions with new X/Y coordinates
+Moves APs across floors/sites and manages planned AP data as part of the workflow.
 
-**CSV Format:**
+### 2. Move AP Position (move_ap_position)
 
-| Device Name  | New Floor                        | New X | New Y |
-|--------------|----------------------------------|-------|-------|
-| AP-NAME-001  | Global/Site/Building/Floor1      | 100.5 | 200.3 |
-| AP-NAME-002  | Global/Site/Building/Floor2      | 150.0 | 250.0 |
-
-**Required Columns:** Device Name, New Floor, New X (optional), New Y (optional)
-
-### 2. Update Positions on Existing Map (`move_existing_map`)
-Updates AP positions on their current floor maps without relocating them.
-
-**Workflow:**
-1. Lookup device UUIDs from DNA Center
-2. Get current floor IDs from existing device locations
-3. Retrieve current AP positions
-4. Update AP positions with new X/Y coordinates
-
-**CSV Format:**
-
-| Device Name  | New X | New Y |
-|--------------|-------|-------|
-| AP-NAME-001  | 120.5 | 210.3 |
-| AP-NAME-002  | 160.0 | 260.0 |
-
-**Required Columns:** Device Name, New X (optional), New Y (optional)
+Updates AP position on map using New X/New Y/New Z values.
 
 ## Usage
 
-### Move AP to New Map
-`
-python dnac-ap-location.py --file devices.csv --dnac-ip <DNAC_IP> --username <USERNAME> --option move_new_map
-`
+### Move AP Location
 
-### Update Positions on Existing Map
-`
-python dnac-ap-location.py --file devices.csv --dnac-ip <DNAC_IP> --username <USERNAME> --option move_existing_map
-`
+```bash
+python dnac-ap-location.py --file devices.csv --dnac-ip <DNAC_IP> --username <USERNAME> --option move_ap_location
+```
+
+### Move AP Position
+
+```bash
+python dnac-ap-location.py --file devices.csv --dnac-ip <DNAC_IP> --username <USERNAME> --option move_ap_position
+```
 
 ### Command Line Arguments
 
-| Argument       | Required | Description                                                |
-|----------------|----------|------------------------------------------------------------|
-| `-f, --file`   | Yes      | Path to CSV file containing device information             |
-| `--dnac-ip`    | No       | DNA Center IP address (prompts if not provided)            |
-| `--dnac-port`  | No       | DNA Center port (default: 443)                             |
-| `--username`   | No       | DNA Center username (prompts if not provided)              |
-| `--option`     | No       | Operation mode: `move_new_map` or `move_existing_map`      |
+| Argument | Required | Description |
+|---|---|---|
+| -f, --file | Yes | Path to CSV input file |
+| --dnac-ip | No | Catalyst Center IP (prompted if omitted) |
+| --dnac-port | No | Catalyst Center port (default: 443) |
+| --username | No | Username (prompted if omitted) |
+| --option | Yes | move_ap_location or move_ap_position |
+
+## CSV Notes
+
+- The script validates CSV columns before processing.
+- At minimum, Device Name and New Floor are required for move_ap_location.
+- For move_ap_position, New X/New Y/New Z are used for coordinate updates.
 
 ## Output
 
-Results are saved to \`devices_with_result.csv\` with detailed status columns for each workflow step.
+- Runtime logs are written based on log_setup configuration.
+- Supported AP metadata is written to map_supported_ap_data.json.
+- The script currently does not guarantee a consolidated output CSV file in all paths.
 
 ## License
 
