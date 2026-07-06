@@ -38,13 +38,13 @@ Updates AP position on map using New X/New Y/New Z values.
 ### Move AP Location
 
 ```bash
-python dnac-ap-location.py --file devices.csv --dnac-ip <DNAC_IP> --username <USERNAME> --option move_ap_location
+python dnac-ap-location.py --file devices_map.csv --dnac-ip <DNAC_IP> --username <USERNAME> --option move_ap_location
 ```
 
 ### Move AP Position
 
 ```bash
-python dnac-ap-location.py --file devices.csv --dnac-ip <DNAC_IP> --username <USERNAME> --option move_ap_position
+python dnac-ap-location.py --file devices_map.csv --dnac-ip <DNAC_IP> --username <USERNAME> --option move_ap_position
 ```
 
 ### Command Line Arguments
@@ -60,8 +60,9 @@ python dnac-ap-location.py --file devices.csv --dnac-ip <DNAC_IP> --username <US
 ## CSV Notes
 
 - The script validates CSV columns before processing.
-- At minimum, Device Name and New Floor are required for move_ap_location.
-- For move_ap_position, New X/New Y/New Z are used for coordinate updates.
+- Sample input file: devices_map.csv
+- For move_ap_position, input uses Device Name, New Floor, and fields starting from New X.
+- For move_ap_location, input uses all options starting from New X (New X through antenna_elevation2).
 
 ## Output
 
